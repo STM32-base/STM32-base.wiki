@@ -2,9 +2,9 @@
 
 Now that's out of the way, welcome to the STM32-base wiki! This wiki will contain most of the more in-depth information about the code and other stuff found in this repository.
 
-## Installation
+## Setup
 
-Visit the [installation page](#) of this wiki to learn how to set up the toolchain needed to compile the code for your STM32 device and how to flash it.
+Visit the [setup page](#) of to learn how to set up the toolchain needed to compile the code for your STM32 device and how to flash it.
 
 ## Devices
 
@@ -16,7 +16,7 @@ Visit the [boards page](#) to learn more about the available STM32-based develop
 
 ## Roadmap
 
-Visit the [roadmap page](#) to learn more about the things that are planned for this repository.
+Visit the [roadmap page](Roadmap) to learn more about the things that are planned for this repository.
 
 ## Contributing
 
