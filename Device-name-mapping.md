@@ -165,10 +165,10 @@ DTCM (Data Tightly Coupled Memory) are given where applicable.
 | **STM32F429xE** |   STM32F429xx   |   512 |  192 |  64 |      4 |
 | **STM32F429xG** |   STM32F429xx   |  1024 |  192 |  64 |      4 |
 | **STM32F429xI** |   STM32F429xx   |  2048 |  192 |  64 |      4 |
-| **STM32F437xG** |   STM32F437xx   |  1024 |  256 |  64 |      4 |
-| **STM32F437xI** |   STM32F437xx   |  2048 |  256 |  64 |      4 |
-| **STM32F439xG** |   STM32F439xx   |  1024 |  256 |  64 |      4 |
-| **STM32F439xI** |   STM32F439xx   |  2048 |  256 |  64 |      4 |
+| **STM32F437xG** |   STM32F437xx   |  1024 |  192 |  64 |      4 |
+| **STM32F437xI** |   STM32F437xx   |  2048 |  192 |  64 |      4 |
+| **STM32F439xG** |   STM32F439xx   |  1024 |  192 |  64 |      4 |
+| **STM32F439xI** |   STM32F439xx   |  2048 |  192 |  64 |      4 |
 | **STM32F446xC** |   STM32F446xE   |   256 |  128 |   - |      - |
 |   STM32F446xE   |   STM32F446xE   |   512 |  128 |   - |      - |
 | **STM32F469xE** |   STM32F469xI   |   512 |  320 |  64 |      4 |
@@ -181,7 +181,7 @@ _\* NOTE: These device names deviate from the standard naming, using the full na
 
 ## STM32F7 mapping
 
-| Device:         | Maps to:        | FLASH | SRAM | DTMC | ITMC | Backup |
+| Device:         | Maps to:        | FLASH | SRAM | DTCM | ITCM | Backup |
 | --------------- | --------------- | :---: | :--: | :--: | :--: | :----: |
 | **STM32F722xC** |   STM32F722xx   |   256 |  192 |   64 |   16 |      4 |
 | **STM32F722xE** |   STM32F722xx   |   512 |  192 |   64 |   16 |      4 |
