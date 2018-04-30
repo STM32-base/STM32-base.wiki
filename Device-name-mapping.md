@@ -1,16 +1,14 @@
-# Device naming and mapping
+To define the device you are using, you must set its name in the make file in your project. This name should be in the form of "STM32F__x_", except for some [STM32F4 devices](#stm32f4-mapping). In addition to the device name mapping, the tables also provide an overview of de sizes of FLASH and SRAM available on the device. The sizes of the backup SRAM, CCM (Core Coupled Memory), ITCM (Instruction Tightly Coupled Memory), and
+DTCM (Data Tightly Coupled Memory) are given where applicable.
 
-To define the device you are using, you must set its name in the make file in your project. This name should be in the form of "STM32F___x_", except for some STM32F4 devices. This page provides you with an overview of the mapping of the device name you can set to the device name used internally. In addition of the device name mapping, this page also provides an overview of the size of FLASH, SRAM. The sizes of the backup SRAM, CCM (Core Coupled Memory), ITCM (Instruction Tightly Coupled Memory), and
-DTCM (Data Tightly Coupled Memory are given where applicable.
+**Bold device names** will be mapped to another value. _Italic device names_ deviate from the standard naming convention. Device names without styling are not mapped and thus are directly used. Memory sizes are given in KB, unless otherwise noted.
 
-Device names marked in **bold** are mapped to another value. Device names marked in _italics_ deviate from the standard mapping. Devices names without any styling are not mapped. Memory sizes are in KB, unless otherwise noted.
-
-* [STM32F0 mapping](#stm32f0-mapping)
-* [STM32F1 mapping](#stm32f1-mapping)
-* [STM32F2 mapping](#stm32f2-mapping)
-* [STM32F3 mapping](#stm32f3-mapping)
-* [STM32F4 mapping](#stm32f4-mapping)
-* [STM32F7 mapping](#stm32f7-mapping)
+* [Jump to STM32F0 mapping](#stm32f0-mapping)
+* [Jump to STM32F1 mapping](#stm32f1-mapping)
+* [Jump to STM32F2 mapping](#stm32f2-mapping)
+* [Jump to STM32F3 mapping](#stm32f3-mapping)
+* [Jump to STM32F4 mapping](#stm32f4-mapping)
+* [Jump to STM32F7 mapping](#stm32f7-mapping)
 
 ## STM32F0 mapping
 
@@ -179,7 +177,7 @@ Device names marked in **bold** are mapped to another value. Device names marked
 | **STM32F479xG** |   STM32F479xI   |  1024 |  320 |  64 |      4 |
 |   STM32F479xI   |   STM32F479xI   |  2048 |  320 |  64 |      4 |
 
-_\* NOTE: These device names deviate from the standard naming, leaving out the "x"._
+_\* NOTE: These device names deviate from the standard naming, using the full name of the device (without the "x")._
 
 ## STM32F7 mapping
 
