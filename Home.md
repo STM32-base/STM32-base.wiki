@@ -4,15 +4,19 @@ Now that's out of the way, welcome to the STM32-base wiki! This wiki will contai
 
 ## Setup
 
-Visit the [setup page](#) of to learn how to set up the toolchain needed to compile the code for your STM32 device and how to flash it.
+Visit the [setup page](Setup) to learn how to set up the STM32-base project and ARM Embedded Toolchain.
+
+## Flashing and debugging
+
+Visit the [flasing and debugging page](#) to learn how to flash your device using a ST-link programmer.
 
 ## Devices
 
-Visit the [devices page](#) to learn more about the different STM32 devices and which of these devices are supported.
+Visit the [devices page](Devices) to learn more about the different STM32 devices and which of these devices are supported.
 
 ## Boards
 
-Visit the [boards page](#) to learn more about the available STM32-based development boards. Both Chinese and official STMicroelectronics boards are listed here.
+Visit the [boards page](Boards) to learn more about the available STM32-based development boards. Both Chinese and official STMicroelectronics boards are listed here.
 
 ## Roadmap
 
