@@ -1,6 +1,13 @@
 # STM32-base Roadmap
 
-This roadmap contains a list of things still to be done. This list has no particular order or priority.
+This roadmap contains a list of things still to be done. This list has no particular order or priority. If you want to contribute, great! Please see [CONTRIBUTING.md]() first!
+
+## Documentation
+
+ * Add pages for each development board owned.
+ * Update devices wiki page.
+ * Add guide on flashing and debugging devices using an ST-link, both clones and official devices.
+ * Add guide on flashing devices using a serial port.
 
 ## Linker files
 
@@ -11,6 +18,7 @@ This roadmap contains a list of things still to be done. This list has no partic
 ## Make files
 
  * Add option to use the STM HAL.
+ * Add option to flash over serial port.
 
 ## Startup
 

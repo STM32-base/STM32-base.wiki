@@ -36,7 +36,7 @@ For Debian based systems you can use the following command:
 
 > The GNU Arm Embedded toolchains are integrated and validated packages featuring the Arm Embedded GCC compiler, libraries and other GNU tools necessary for bare-metal software development on devices based on the Arm Cortex-M and Cortex-R processors.
 
-_ - [ARM](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm)_
+_- [ARM](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm)_
 
 The GNU ARM Embedded Toolchain can be installed through `apt-get`, however, this version seems to be outdated as it does not support Cortex-M7 processors. Therefore it is recommended to use download the GNU ARM Embedded Toolchain [directly from ARM, here](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads).
 
@@ -148,13 +148,20 @@ make
 
 If compilation comleted without any errors, you have successfully installed the STM32-base project and one or more of its templates.
 
-You might want to flash your compiled test project. _IMPORTANT: The templates support only one specific (range of) device(s)._ You need to make sure the right device name is set in the Makefile that comes with the template projects. Then you need to make sure the right registers are set in the main.c file, especially the pin-number for the on-board LED, if your development board has one.
+## Step 5: Flasing
 
-Supported at the moment:
+The next thing to do is flashing your compiled code to your STM32 device. All templates are made to "Blink" GPIO bank C pin 13 by default. This _should_ work on all devices in the supported series.
 
- * F0 -> STM32F030x6, flashing LED at GPIO A4
- * F1 -> STM32F103x8, flashing LED at GPIO C13
- * F2 -> STM32F205xx, flashing LED at GPIO C13
- * F3 -> STM32F301x8, flashing LED at GPIO C13 (untested)
- * F4 -> STM32F407xE, flashing LED at GPIO B9
- * F7 -> STM32F722xE, flashing LED at GPIO C13 (untested)
+Before flashing, make sure to:
+
+ * have changed the device name in your templates make file;
+ * have changed the GPIO bank if your device does not support GPIO bank C;
+ * and changed the GPIO pin number being "Blinked" to a pin connected to a LED
+
+If you manually add a LED, connect:
+
+ * the anode (+ side, long leg) to the 3.3V source of your development board;
+ * the cathode (- side, short leg) to a resistor (100Ω should be fine);
+ * the other side of the resistor to a GPIO port of your choice
+
+If you've done al things listed above, you should be able to flash a LED, either one solderd on your development board or a external one.

@@ -1,30 +1,30 @@
 **NOTE: This project is work-in-progress! Anything can (and most likely will) change! Do not use the code found in this project for any critical system(s). The use of this code and its documentation is at your own risk!**
 
-Now that's out of the way, welcome to the STM32-base wiki! This wiki will contain most of the more in-depth information about the code and other stuff found in this repository.
+Now that's out of the way, welcome to the STM32-base wiki! This wiki will contain most of the more in-depth information about the code found in the STM32-base repository and any related things that should not live in the STM32-base repository itself.
 
 ## Setup
 
-Visit the [setup page](Setup) to learn how to set up the STM32-base project and ARM Embedded Toolchain.
+If you want to know how to get started with the STM32-base project, please follow the [setup guide](Setup). This page will guide you trough setting up the ARM Embedded Toolchain and creating your first project.
 
 ## Flashing and debugging
 
-Visit the [flasing and debugging page](#) to learn how to flash your device using a ST-link programmer.
+If you want to know how to flash and debug your device with the open-source ST-link software, see the [flasing and debugging guide](#).
 
 ## Devices
 
-Visit the [devices page](Devices) to learn more about the different STM32 devices and which of these devices are supported.
+If you want to know if your device is supported by and tested with the STM32-base project, take a look at the tables on the [devices page](Devices).
 
 ## Boards
 
-Visit the [boards page](Boards) to learn more about the available STM32-based development boards. Both Chinese and official STMicroelectronics boards are listed here.
+If you want to know more about that one Chinese development board you bought off Ebay of AliExpress, see the [boards page here](Boards). This is not an complete overview, but I try to cover as many boards as I am able to. I will also add official ST Nucleo and Discovery boards to this overview, soon.
 
 ## Roadmap
 
-Visit the [roadmap page](Roadmap) to learn more about the things that are planned for this repository.
+If you want to know what things will be worked on in the future, take a look at the [roadmap](Roadmap).
 
 ## Contributing
 
-Visit the [contributing page](#) to learn how you can contribute to this project.
+If you feel like contributing to this project in any way, please see [CONTRIBUTING.md](https://github.com/ThomasGravekamp/STM32-base/blob/master/CONTRIBUTING.md) for more information on how to do that.
 
 ## About this project & me
 
