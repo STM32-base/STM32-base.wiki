@@ -8,11 +8,11 @@ This board features a `STM32F051C8T6` microcontroller in a LQFP48 package. Refer
 
 | Device           | STM32F051C8T6 |
 | ---------------- | ------------- |
-| Package          |        LQFP48 |
-| Core             |     Cortex-M0 |
-| FLASH            |          16KB |
-| SRAM             |           8KB |
-| Max. Clock Speed |         48MHz |
+| Package          | LQFP48        |
+| Core             | Cortex-M0     |
+| FLASH            | 16KB          |
+| SRAM             | 8KB           |
+| Max. Clock Speed | 48MHz         |
 
 ## Crystals
 
@@ -20,7 +20,7 @@ This board features a HSE (High Speed External) crystal and a LSE (Low Speed Ext
 
 # Power
 
-This board has a XC6204 voltage regulator capable of providing +3.3V at 150mA. It can be powered through USB via the Micro-USB connector or via one of the +5V pins. Alternatively, this board can be powered directly via a +3.3V power source.
+This board has a [Torex Semiconductor XC6204 (designator: 4A2D)](https://www.torexsemi.com/file/xc6204/XC6204-XC6205.pdf) voltage regulator capable of providing +3.3V at 150mA. It can be powered through USB via the Micro-USB connector or via one of the +5V pins. Alternatively, this board can be powered directly via a +3.3V power source.
 
 _Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There are no protection diodes in place. This means you can not power the board through USB and a 5 volt power supply at the same time._
 
@@ -32,76 +32,80 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
 
 The upper main header as seen on the top view. Pins listed in a clock-wise order.
 
-| Pin   | Connected to | Remarks |
-| ----: | ------------ | ------- |
-| G     | Ground plane |         |
-| G     | Ground plane |         |
-| 3.3   |   +3.3V rail |         |
-| B2    |          PB2 |         |
-| B11   |         PB11 |         |
-| B10   |         PB10 |         |
-| B1    |          PB1 |         |
-| B0    |          PB0 |         |
-| A7    |          PA7 |         |
-| A6    |          PA6 |         |
-| A5    |          PA5 |         |
-| A4    |          PA4 |         |
-| A3    |          PA3 |         |
-| A2    |          PA2 |         |
-| A1    |          PA1 |         |
-| A0    |          PA0 |         |
-| C15   |         PC15 |         |
-| C14   |         PC14 |         |
-| C13   |         PC13 |         |
-| VB    |         VBAT |         |
+| Pin   | Connected to |
+| ----: | ------------ |
+| G     | Ground plane |
+| G     | Ground plane |
+| 3.3   | +3.3V rail   |
+| B2    | PB2          |
+| B11   | PB11         |
+| B10   | PB10         |
+| B1    | PB1          |
+| B0    | PB0          |
+| A7    | PA7          |
+| A6    | PA6          |
+| A5    | PA5          |
+| A4    | PA4          |
+| A3    | PA3          |
+| A2    | PA2          |
+| A1    | PA1          |
+| A0    | PA0          |
+| C15   | PC15         |
+| C14   | PC14         |
+| C13   | PC13         |
+| VB    | VBAT         |
 
 ### Header 2
 
 The lower main header as seen on the top view. Pins listed in a clock wise order.
 
-| Pin   | Connected to | Remarks |
-| ----: | ------------ | ------- |
-| 3.3   |   +3.3V rail |         |
-| G     | Ground plane |         |
-| 5V    |     +5V rail | Directly connected to the micro USB VCC pin. |
-| B9    |          PB9 |         |
-| B8    |          PB8 |         |
-| B7    |          PB7 |         |
-| B6    |          PB6 |         |
-| B5    |          PB5 |         |
-| B4    |          PB4 |         |
-| B3    |          PB3 |         |
-| A15   |         PA15 |         |
-| A12   |         PA12 |         |
-| A11   |         PA11 |         |
-| A10   |         PA10 |         |
-| A9    |          PA9 |         |
-| A8    |          PA8 |         |
-| B15   |         PB15 |         |
-| B14   |         PB14 |         |
-| B13   |         PB13 |         |
-| B12   |         PB12 |         |
+| Pin   | Connected to |
+| ----: | ------------ |
+| 3.3   | +3.3V rail   |
+| G     | Ground plane |
+| 5V    | +5V rail     |
+| B9    | PB9          |
+| B8    | PB8          |
+| B7    | PB7          |
+| B6    | PB6          |
+| B5    | PB5          |
+| B4    | PB4          |
+| B3    | PB3          |
+| A15   | PA15         |
+| A12   | PA12         |
+| A11   | PA11         |
+| A10   | PA10         |
+| A9    | PA9          |
+| A8    | PA8          |
+| B15   | PB15         |
+| B14   | PB14         |
+| B13   | PB13         |
+| B12   | PB12         |
 
 ### Micro-USB
 
 This board has a Micro-USB connector. Only the +5V and GND pins of this connector are connected since the `STM32F051C8T6` does not support USB connectivity.
 
-| Pin   | Connected to | Remarks |
-| ----: | ------------ | ------- |
-| VCC   |     +5V rail | Warning: This pin is directly connected to the 5V pins on the headers. Do not use USB while connected to an external power supply. |
-| D-    |         N.C. |         |
-| D+    |         N.C. |         |
-| ID    |         N.C. |         |
-| GND   | Ground plane |         |
+_Warning: The +5V pin is directly connected to the +5V pins on the headers. Do not use USB power while connected to an external power supply._
+
+| Pin   | Connected to |
+| ----: | ------------ |
+| VCC   | +5V rail     |
+| D-    | N.C.         |
+| D+    | N.C.         |
+| ID    | N.C.         |
+| GND   | Ground plane |
 
 ### SWD Header
 
-| Pin   | Connected to | Remarks |
-| ----: | ------------ | ------- |
-| GND   | Ground plane |         |
-| CLK   |         PA14 | Clock, connect to SWCLK on debugger. |
-| DIO   |         PA13 | Data In/Out, connect to SWDIO on debugger. |
-| 3.3   |   +3.3V rail |         |
+The SWD header can be used to connect your board to a ST-Link debugger. To do this, connect the CLK pin to the SWCLK pin on your debugger and the DIO pin to the SWDIO pin on your debugger.
+
+| Pin   | Connected to |
+| ----: | ------------ |
+| GND   | Ground plane |
+| CLK   | PA14         |
+| DIO   | PA13         |
+| 3.3   | +3.3V rail   |
 
 ## LEDs
 
@@ -114,7 +118,7 @@ This board has a Micro-USB connector. Only the +5V and GND pins of this connecto
 
 | Name  | Device       | Type         | Use |
 | ----- | ------------ | ------------ | --- |
-| REST  | Reset button |  Push button | Resets the device by pulling the NRST low. |
+| REST  | Reset button | Push button  | Resets the device by pulling NRST low. |
 | BOOT0 | BOOT0 jumper | 1-way Jumper | Used to select boot mode. Put jumper in place to pull BOOT0 up. |
 
 # PCB

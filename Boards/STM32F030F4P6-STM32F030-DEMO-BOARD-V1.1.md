@@ -8,11 +8,11 @@ This board features an `STM32F030F4P6` device in a TSSOP20 package. It is the sm
 
 | Device           | STM32F030F4P6 |
 | ---------------- | ------------- |
-| Package          |       TSSOP20 |
-| Core             |     Cortex-M0 |
-| FLASH            |          16KB |
-| SRAM             |           4KB |
-| Max. Clock Speed |         48MHz |
+| Package          | TSSOP20       |
+| Core             | Cortex-M0     |
+| FLASH            | 16KB          |
+| SRAM             | 4KB           |
+| Max. Clock Speed | 48MHz         |
 
 ## Crystals
 
@@ -20,13 +20,11 @@ This board features only an HSE (High Speed External) crystal. This crystal osci
 
 # Power
 
-This board has an [AMS1117](http://www.advanced-monolithic.com/pdf/ds1117.pdf) voltage regulator capable of providing +3.3V at 1000mA. It can be powered through USB via the Micro-USB connector or via one of the +5V pins. Alternatively, this board can be powered directly via a +3.3V power source.
+This board has an [Advanced Monolithic AMS1117](http://www.advanced-monolithic.com/pdf/ds1117.pdf) voltage regulator capable of providing +3.3V at 1000mA. It can be powered through USB via the Micro-USB connector or via one of the +5V pins. Alternatively, this board can be powered directly via a +3.3V power source.
 
 _Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There are no protection diodes in place. This means you can not power the board through USB and a 5 volt power supply at the same time._
 
 # Features
-
-This board has two main headers exposing the pins of the microcontroller and some power pins. In addition to those headers, there is a 4-pin header exposing the serial port and a 4-pin header exposing the SWD debugging interface.
 
 ## Connectivity
 
@@ -34,67 +32,69 @@ This board has two main headers exposing the pins of the microcontroller and som
 
 The upper main header as seen on the top view. Pins listed in a clock-wise order.
 
-| Pin   | Connected to | Remarks |
-| ----: | ------------ | ------- |
-| 5V    |     +5V rail | Directly connected to the micro USB VCC pin. |
-| 5V    |     +5V rail | Directly connected to the micro USB VCC pin. |
-| PA14  |         PA14 |         |
-| PA13  |         PA13 |         |
-| PA10  |         PA10 |         |
-| PA9   |          PA9 |         |
-| PB1   |          PB1 |         |
-| PA7   |          PA7 |         |
-| PA6   |          PA6 |         |
-| PA5   |          PA5 |         |
-| 3V3   |   +3.3V rail |         |
+| Pin   | Connected to |
+| ----: | ------------ |
+| 5V    | +5V rail     |
+| 5V    | +5V rail     |
+| PA14  | PA14         |
+| PA13  | PA13         |
+| PA10  | PA10         |
+| PA9   | PA9          |
+| PB1   | PB1          |
+| PA7   | PA7          |
+| PA6   | PA6          |
+| PA5   | PA5          |
+| 3V3   | +3.3V rail   |
 
 ### Header 2
 
 The lower main header as seen on the top view. Pins listed in a clock-wise order.
 
-| Pin   | Connected to | Remarks |
-| ----: | ------------ | ------- |
-| GND   | Ground plane |         |
-| PA4   |          PA4 |         |
-| PA3   |          PA3 |         |
-| PA2   |          PA2 |         |
-| PA1   |          PA1 |         |
-| PA0   |          PA0 |         |
-| VDDA  |         VDDA | Analog power supply. |
-| NRST  |         NRST | Reset pin. Can be pulled low to reset the device. This pin is pulled low by the device in case of an internal reset. |
-| PF1   |          PF1 |         |
-| PF0   |          PF0 |         |
-| BOOT0 |        BOOT0 | Boot memory selection. Set to 0 (Ground) to boot from FLASH. Set to 1 (+3.3V) to boot from SRAM. |
+| Pin   | Connected to |
+| ----: | ------------ |
+| GND   | Ground plane |
+| PA4   | PA4          |
+| PA3   | PA3          |
+| PA2   | PA2          |
+| PA1   | PA1          |
+| PA0   | PA0          |
+| VDDA  | VDDA         |
+| NRST  | NRST         |
+| PF1   | PF1          |
+| PF0   | PF0          |
+| BOOT0 | BOOT0        |
 
 ### Micro-USB
 
 This board has a Micro-USB connector. Only the +5V and GND pins of this connector are connected since the `STM32F030F4P6` does not support USB connectivity.
 
-| Pin   | Connected to | Remarks |
-| ----: | ------------ | ------- |
-| VCC   |     +5V rail | Warning: This pin is directly connected to the 5V pins on the headers. Do not use USB while connected to an external power supply. |
-| D-    |         N.C. |         |
-| D+    |         N.C. |         |
-| ID    |         N.C. |         |
-| GND   | Ground plane |         |
+_Warning: The +5V pin is directly connected to the +5V pins on the headers. Do not use USB power while connected to an external power supply._
+
+| Pin   | Connected to |
+| ----: | ------------ |
+| VCC   | +5V rail     |
+| D-    | N.C.         |
+| D+    | N.C.         |
+| ID    | N.C.         |
+| GND   | Ground plane |
 
 ### Serial Header
 
-| Pin   | Connected to | Remarks |
-| ----: | ------------ | ------- |
-| 3V3   |   +3.3V rail |         |
-| GND   | Ground plane |         |
-| TXD   |          PA9 | Tx, connect to Rx pin of other device. |
-| RXD   |         PA10 | Rx, connect to Tx pin of other device. |
+| Pin   | Connected to |
+| ----: | ------------ |
+| 3V3   | +3.3V rail   |
+| GND   | Ground plane |
+| TXD   | PA9          |
+| RXD   | PA10         |
 
 ### SWD Header
 
-| Pin   | Connected to | Remarks |
-| ----: | ------------ | ------- |
-| 3V3   |   +3.3V rail |         |
-| DIO   |         PA13 | Data In/Out, connect to SWDIO on debugger. |
-| CLK   |         PA14 | Clock, connect to SWCLK on debugger. |
-| GND   | Ground plane |         |
+| Pin   | Connected to |
+| ----: | ------------ |
+| 3V3   | +3.3V rail   |
+| DIO   | PA13         |
+| CLK   | PA14         |
+| GND   | Ground plane |
 
 ## LEDs
 
@@ -108,7 +108,7 @@ This board has a Micro-USB connector. Only the +5V and GND pins of this connecto
 
 | Name  | Device       | Type         | Use |
 | ----- | ------------ | ------------ | --- |
-|     - | Reset button |  Push button | Resets the device by pulling the NRST low. |
+|     - | Reset button | Push button  | Resets the device by pulling NRST low. |
 |     - | BOOT0 jumper | 2-way Jumper | Used to select boot mode. |
 
 # PCB
