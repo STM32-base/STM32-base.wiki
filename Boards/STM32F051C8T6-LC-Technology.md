@@ -4,15 +4,15 @@ The **LC Technology** is a small Chinese development board featuring a `STM32F05
 
 # Microcontroller
 
-This board features a `STM32F051C8T6` microcontroller in a LQFP48 package. Refer to the table below for more information on this device.
+This board features a `STM32F051C8T6` microcontroller in a LQFP48 package. Refer to the table below for more information on this specific device.
 
 | Device           | STM32F051C8T6 |
 | ---------------- | ------------- |
-| Package          |        LQFP48 |
-| Core             |     Cortex-M0 |
-| FLASH            |          16KB |
-| SRAM             |           8KB |
-| Max. Clock Speed |         48MHz |
+| Package          | LQFP48        |
+| Core             | Cortex-M0     |
+| FLASH            | 16KB          |
+| SRAM             | 8KB           |
+| Max. Clock Speed | 48MHz         |
 
 ## Crystals
 

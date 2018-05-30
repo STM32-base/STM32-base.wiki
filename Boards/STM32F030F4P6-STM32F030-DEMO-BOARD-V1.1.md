@@ -4,7 +4,7 @@ The **STM32F030 DEMO BOARD V1.1** is a small Chinese development board featuring
 
 # Microcontroller
 
-This board features an `STM32F030F4P6` device in a TSSOP20 package. It is the smallest device available in the STM32 family. Refer to the table below for more information on this device.
+This board features an `STM32F030F4P6` device in a TSSOP20 package. It is the smallest device available in the STM32 family. Refer to the table below for more information on this specific device.
 
 | Device           | STM32F030F4P6 |
 | ---------------- | ------------- |

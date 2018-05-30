@@ -4,7 +4,7 @@ The **F0 Blue Pill** is a small Chinese development board featuring a `STM32F051
 
 # Microcontroller
 
-This board features a `STM32F051C8T6` microcontroller in a LQFP48 package. Refer to the table below for more information on this device.
+This board features an `STM32F051C8T6` microcontroller in a LQFP48 package. Refer to the table below for more information on this specific device.
 
 | Device           | STM32F051C8T6 |
 | ---------------- | ------------- |
