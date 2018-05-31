@@ -1,4 +1,6 @@
-This page contains a list of STM32 development boards, both Chinese made and official. This list also reflects all the boards I currently own.
+This page contains a list of STM32 development boards, both Chinese and official.
+
+Every board page contains a small introduction on the board itself with some background information with a large table (factsheet) containing all kinds of useful information on the board itself. Then there are generally three pictures of the board (perspective, top and bottom view). After the pictures are some tables describing the headers, connectors and I/O (LEDs, buttons, ...).
 
 # STM32F0 boards
 
@@ -9,4 +11,5 @@ This page contains a list of STM32 development boards, both Chinese made and off
 # STM32F1 boards
 
  * [STM32F103C8T6 - Blue Pill](STM32F103C8T6-Blue-Pill)
+ * [STM32F103C8T6 - Maple Mini Clone](STM32F103C8T6-Maple-Mini-Clone)
  * [STM32F103C8T6 - RobotDyn Black Pill](STM32F103C8T6-RobotDyn-Black-Pill)
