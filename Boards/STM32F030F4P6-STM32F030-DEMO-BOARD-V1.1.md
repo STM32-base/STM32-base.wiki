@@ -1,39 +1,114 @@
+![STM32F030 DEMO BOARD V1.1](assets/boards/STM32F030F4P6_STM32F030_DEMO_BOARD_V1.1-4.jpg)
+
+The **STM32F030 DEMO BOARD V1.1** is a small Chinese development board featuring an `STM32F030F4P6` microcontroller. The `STM32F030F4P6` is the smallest device available in the STM32 family when it comes to pin count.
+
+_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
+
+_Note: Because the `STM32F030F4P6` does not support USB, only the power pins on the USB connector are connected._
+
+<table>
+    <tr>
+        <td rowspan="6"><b>Microcontroller</b></td>
+        <td>Part</td>
+        <td>STM32F030F4P6</td>
+    </tr>
+    <tr>
+        <td>Package</td>
+        <td>TSSOP20</td>
+    </tr>
+    <tr>
+        <td>Core</td>
+        <td>Cortex-M0</td>
+    </tr>
+    <tr>
+        <td>FLASH</td>
+        <td>16KB</td>
+    </tr>
+    <tr>
+        <td>SRAM</td>
+        <td>4KB</td>
+    </tr>
+    <tr>
+        <td>Max. Clock Speed</td>
+        <td>48MHz</td>
+    </tr>
+    <tr>
+        <td rowspan="2"><b>Crystals</b></td>
+        <td>HSE (High Speed External)</td>
+        <td>8MHz</td>
+    </tr>
+    <tr>
+        <td>LSE (Low Speed External)</td>
+        <td>None</td>
+    </tr>
+    <tr>
+        <td rowspan="3"><b>Power</b></td>
+        <td>Sources</td>
+        <td><code>3V3</code> pin (+3.3V)<br />USB connector (+5V)<br /><code>5V</code> pin (+5V)</td>
+    </tr>
+    <tr>
+        <td>Regulator</td>
+        <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Output</td>
+        <td>+3.3V @ 1000mA</td>
+    </tr>
+    <tr>
+        <td rowspan="4"><b>Connectivity</b></td>
+        <td>Headers</td>
+        <td>2x 1x11 male dupont headers (2.54mm)</td>
+    </tr>
+    <tr>
+        <td>Specific headers</td>
+        <td>Serial (1x4 male dupont (2.54mm))</td>
+    </tr>
+    <tr>
+        <td>Debug</td>
+        <td>SWD (1x4 male dupont (2.54mm))</td>
+    </tr>
+    <tr>
+        <td>USB</td>
+        <td>Micro (power only)</td>
+    </tr>
+    <tr>
+        <td rowspan="2"><b>I/O</b></td>
+        <td>LEDs</td>
+        <td>1x Power LED (+3.3V)<br />1x User controllable LED (<code>PA4</code>)</td>
+    </tr>
+    <tr>
+        <td>Buttons, switches and jumpers</td>
+        <td>1x Reset button (<code>NRST</code>)<br />1x 2-way jumper (<code>BOOT0</code>)</td>
+    </tr>
+    <tr>
+        <td rowspan="3"><b>PCB</b></td>
+        <td>Colour</td>
+        <td>Blue</td>
+    </tr>
+    <tr>
+        <td>Size</td>
+        <td>45mm x 30mm</td>
+    </tr>
+    <tr>
+        <td>Mounting</td>
+        <td>4 mounting holes (M3)</td>
+    </tr>
+</table>
+
+# Pictures
+
 ![STM32F030 DEMO BOARD V1.1](assets/boards/STM32F030F4P6_STM32F030_DEMO_BOARD_V1.1-1.jpg)
 
-The **STM32F030 DEMO BOARD V1.1** is a small Chinese development board featuring a `STM32F030F4P6` microcontroller. This board can be bought from Ebay and Aliexpress. Actual board design may vary.
+![STM32F030 DEMO BOARD V1.1 Top view](assets/boards/STM32F030F4P6_STM32F030_DEMO_BOARD_V1.1-2.jpg)
 
-# Microcontroller
+![STM32F030 DEMO BOARD V1.1 Bottom view](assets/boards/STM32F030F4P6_STM32F030_DEMO_BOARD_V1.1-3.jpg)
 
-This board features an `STM32F030F4P6` device in a TSSOP20 package. It is the smallest device available in the STM32 family. Refer to the table below for more information on this specific device.
-
-| Device           | STM32F030F4P6 |
-| ---------------- | ------------- |
-| Package          | TSSOP20       |
-| Core             | Cortex-M0     |
-| FLASH            | 16KB          |
-| SRAM             | 4KB           |
-| Max. Clock Speed | 48MHz         |
-
-## Crystals
-
-This board features only an HSE (High Speed External) crystal. This crystal oscillates at a frequency of 8MHz.
-
-# Power
-
-This board has an [Advanced Monolithic AMS1117](http://www.advanced-monolithic.com/pdf/ds1117.pdf) voltage regulator capable of providing +3.3V at 1000mA. It can be powered through USB via the Micro-USB connector or via one of the +5V pins. Alternatively, this board can be powered directly via a +3.3V power source.
-
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There are no protection diodes in place. This means you can not power the board through USB and a 5 volt power supply at the same time._
-
-# Features
-
-## Connectivity
-
-### Header 1
+# Header 1
 
 The upper main header as seen on the top view. Pins listed in a clock-wise order.
 
 | Pin   | Connected to |
-| ----: | ------------ |
+| ----- | ------------ |
 | 5V    | +5V rail     |
 | 5V    | +5V rail     |
 | PA14  | PA14         |
@@ -46,12 +121,12 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | PA5   | PA5          |
 | 3V3   | +3.3V rail   |
 
-### Header 2
+# Header 2
 
 The lower main header as seen on the top view. Pins listed in a clock-wise order.
 
 | Pin   | Connected to |
-| ----: | ------------ |
+| ----- | ------------ |
 | GND   | Ground plane |
 | PA4   | PA4          |
 | PA3   | PA3          |
@@ -64,63 +139,40 @@ The lower main header as seen on the top view. Pins listed in a clock-wise order
 | PF0   | PF0          |
 | BOOT0 | BOOT0        |
 
-### Micro-USB
-
-This board has a Micro-USB connector. Only the +5V and GND pins of this connector are connected since the `STM32F030F4P6` does not support USB connectivity.
-
-_Warning: The +5V pin is directly connected to the +5V pins on the headers. Do not use USB power while connected to an external power supply._
+# USB
 
 | Pin   | Connected to |
-| ----: | ------------ |
+| ----- | ------------ |
 | VCC   | +5V rail     |
 | D-    | N.C.         |
 | D+    | N.C.         |
 | ID    | N.C.         |
 | GND   | Ground plane |
 
-### Serial Header
+# Serial
 
 | Pin   | Connected to |
-| ----: | ------------ |
+| ----- | ------------ |
 | 3V3   | +3.3V rail   |
 | GND   | Ground plane |
 | TXD   | PA9          |
 | RXD   | PA10         |
 
-### SWD Header
+# SWD
 
 | Pin   | Connected to |
-| ----: | ------------ |
+| ----- | ------------ |
 | 3V3   | +3.3V rail   |
 | DIO   | PA13         |
 | CLK   | PA14         |
 | GND   | Ground plane |
 
-## LEDs
+# I/O
 
-| Name | Use   | Remarks |
-| ---- | ----: | ------- |
-|    - | Power | Indicates power on the +3.3V rail. |
-|    - | USER1 | User controlable, connected to PA4. |
+| Name   | Type         | Use   | Direction | Connected to |
+| ------ | ------------ | ----- | --------- | ------------ |
+| -      | LED          | Power | -         | +3.3V rail   |
+| -      | LED          | User  | Sink      | PA4          |
+| -      | Push button  | Reset | Low       | NRST         |
+| -      | 2-way jumper | BOOT0 | -         | BOOT0        |
 
-
-## Buttons, switches and jumpers
-
-| Name  | Device       | Type         | Use |
-| ----- | ------------ | ------------ | --- |
-|     - | Reset button | Push button  | Resets the device by pulling NRST low. |
-|     - | BOOT0 jumper | 2-way Jumper | Used to select boot mode. |
-
-# PCB
-
-The PCB has a blue solder mask. Its size is 45mm by 30mm, excluding headers and connectors. The PCB has four mounting holes.
-
-# Pictures
-
-![STM32F030 DEMO BOARD V1.1](assets/boards/STM32F030F4P6_STM32F030_DEMO_BOARD_V1.1-1.jpg)
-
-![STM32F030 DEMO BOARD V1.1 Top view](assets/boards/STM32F030F4P6_STM32F030_DEMO_BOARD_V1.1-2.jpg)
-
-![STM32F030 DEMO BOARD V1.1 Bottom view](assets/boards/STM32F030F4P6_STM32F030_DEMO_BOARD_V1.1-3.jpg)
-
-![STM32F030 DEMO BOARD V1.1 Variations](assets/boards/STM32F030F4P6_STM32F030_DEMO_BOARD_V1.1-4.jpg)

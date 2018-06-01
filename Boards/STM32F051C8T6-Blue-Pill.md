@@ -1,34 +1,109 @@
 ![F0 Blue Pill](assets/boards/STM32F051C8T6_Blue_Pill-1.jpg)
 
-The **F0 Blue Pill** is a small Chinese development board featuring a `STM32F051C8T6` microcontroller. This board can be bought from Ebay and Aliexpress. It is very similar to the "original" Blue Pill board.
+The **F0 Blue Pill** is a small Chinese development board very similar to the [Blue Pill](STM32F103C8T6-Blue-Pill). It has the same dimensions and looks very similar. However, instead of an `STM32F103C8T6` this board features an `STM32F051C8T6` microcontroller. This board can be bought from Ebay and Aliexpress.
 
-# Microcontroller
+_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
 
-This board features an `STM32F051C8T6` microcontroller in a LQFP48 package. Refer to the table below for more information on this specific device.
+_Note: Because the `STM32F051C8T6` does not support USB, only the power pins on the USB connector are connected._
 
-| Device           | STM32F051C8T6 |
-| ---------------- | ------------- |
-| Package          | LQFP48        |
-| Core             | Cortex-M0     |
-| FLASH            | 16KB          |
-| SRAM             | 8KB           |
-| Max. Clock Speed | 48MHz         |
+<table>
+    <tr>
+        <td rowspan="6"><b>Microcontroller</b></td>
+        <td>Part</td>
+        <td>STM32F051C8T6</td>
+    </tr>
+    <tr>
+        <td>Package</td>
+        <td>LQFP48</td>
+    </tr>
+    <tr>
+        <td>Core</td>
+        <td>Cortex-M0</td>
+    </tr>
+    <tr>
+        <td>FLASH</td>
+        <td>16KB</td>
+    </tr>
+    <tr>
+        <td>SRAM</td>
+        <td>8KB</td>
+    </tr>
+    <tr>
+        <td>Max. Clock Speed</td>
+        <td>48MHz</td>
+    </tr>
+    <tr>
+        <td rowspan="2"><b>Crystals</b></td>
+        <td>HSE (High Speed External)</td>
+        <td>8MHz</td>
+    </tr>
+    <tr>
+        <td>LSE (Low Speed External)</td>
+        <td>32.768kHz</td>
+    </tr>
+    <tr>
+        <td rowspan="3"><b>Power</b></td>
+        <td>Sources</td>
+        <td><code>3V3</code> pin (+3.3V) <br /> USB connector (+5V) <br /> <code>5V</code> pin (+5V)</td>
+    </tr>
+    <tr>
+        <td>Regulator</td>
+        <td><a href="https://www.torexsemi.com/file/xc6204/XC6204-XC6205.pdf">XC6204 (designator: 4A2D)</a></td>
+    </tr>
+    <tr>
+        <td>Output</td>
+        <td>+3.3V @ 150mA</td>
+    </tr>
+    <tr>
+        <td rowspan="4"><b>Connectivity</b></td>
+        <td>Headers</td>
+        <td>2x 1x20 male dupont headers (2.54mm)</td>
+    </tr>
+    <tr>
+        <td>Specific headers</td>
+        <td>None</td>
+    </tr>
+    <tr>
+        <td>Debug</td>
+        <td>SWD (1x4 male dupont (2.54mm))</td>
+    </tr>
+    <tr>
+        <td>USB</td>
+        <td>Micro (power only)</td>
+    </tr>
+    <tr>
+        <td rowspan="2"><b>I/O</b></td>
+        <td>LEDs</td>
+        <td>1x Power LED (+3.3V)<br />1x User controllable LED (<code>PC13</code>)</td>
+    </tr>
+    <tr>
+        <td>Buttons, switches and jumpers</td>
+        <td>1x Reset button (<code>NRST</code>)<br />1x 1-way jumper (<code>BOOT0</code>)</td>
+    </tr>
+    <tr>
+        <td rowspan="3"><b>PCB</b></td>
+        <td>Colour</td>
+        <td>Blue</td>
+    </tr>
+    <tr>
+        <td>Size</td>
+        <td>53mm x 23mm</td>
+    </tr>
+    <tr>
+        <td>Mounting</td>
+        <td>Breadboard</td>
+    </tr>
+</table>
 
-## Crystals
+# Pictures
 
-This board features a HSE (High Speed External) crystal and a LSE (Low Speed External) crystal. The HSE oscillates at a frequency of 8MHz. The LSE crystal oscillates at a frequency of 32.768kHz.
+![F0 Blue Pill](assets/boards/STM32F051C8T6_Blue_Pill-1.jpg)
 
-# Power
+![F0 Blue Pill Top view](assets/boards/STM32F051C8T6_Blue_Pill-2.jpg)
 
-This board has a [Torex Semiconductor XC6204 (designator: 4A2D)](https://www.torexsemi.com/file/xc6204/XC6204-XC6205.pdf) voltage regulator capable of providing +3.3V at 150mA. It can be powered through USB via the Micro-USB connector or via one of the +5V pins. Alternatively, this board can be powered directly via a +3.3V power source.
+![F0 Blue Pill Bottom view](assets/boards/STM32F051C8T6_Blue_Pill-3.jpg)
 
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There are no protection diodes in place. This means you can not power the board through USB and a 5 volt power supply at the same time._
-
-# Features
-
-## Connectivity
-
-### Header 1
+# Header 1
 
 The upper main header as seen on the top view. Pins listed in a clock-wise order.
 
@@ -55,7 +130,7 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | C13   | PC13         |
 | VB    | VBAT         |
 
-### Header 2
+# Header 2
 
 The lower main header as seen on the top view. Pins listed in a clock wise order.
 
@@ -82,11 +157,7 @@ The lower main header as seen on the top view. Pins listed in a clock wise order
 | B13   | PB13         |
 | B12   | PB12         |
 
-### Micro-USB
-
-This board has a Micro-USB connector. Only the +5V and GND pins of this connector are connected since the `STM32F051C8T6` does not support USB connectivity.
-
-_Warning: The +5V pin is directly connected to the +5V pins on the headers. Do not use USB power while connected to an external power supply._
+# USB
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -96,9 +167,7 @@ _Warning: The +5V pin is directly connected to the +5V pins on the headers. Do n
 | ID    | N.C.         |
 | GND   | Ground plane |
 
-### SWD Header
-
-The SWD header can be used to connect your board to a ST-Link debugger. To do this, connect the CLK pin to the SWCLK pin on your debugger and the DIO pin to the SWDIO pin on your debugger.
+# SWD Header
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -107,28 +176,11 @@ The SWD header can be used to connect your board to a ST-Link debugger. To do th
 | DIO   | PA13         |
 | 3.3   | +3.3V rail   |
 
-## LEDs
+# I/O
 
-| Name | Use   | Remarks |
-| ---- | ----: | ------- |
-|  PWR | Power | Indicates power on the +3.3V rail. |
-| PC13 | USER1 | User controlable, connected to PA4. |
-
-## Buttons, switches and jumpers
-
-| Name  | Device       | Type         | Use |
-| ----- | ------------ | ------------ | --- |
-| REST  | Reset button | Push button  | Resets the device by pulling NRST low. |
-| BOOT0 | BOOT0 jumper | 1-way Jumper | Used to select boot mode. Put jumper in place to pull BOOT0 up. |
-
-# PCB
-
-The PCB has a blue solder mask. Its size is 53mm by 23mm, excluding headers and connectors. The PCB has no mounting holes. However, it fits in a breadboard.
-
-# Pictures
-
-![F0 Blue Pill](assets/boards/STM32F051C8T6_Blue_Pill-1.jpg)
-
-![F0 Blue Pill Top view](assets/boards/STM32F051C8T6_Blue_Pill-2.jpg)
-
-![F0 Blue Pill Bottom view](assets/boards/STM32F051C8T6_Blue_Pill-3.jpg)
+| Name   | Type         | Use   | Direction | Connected to |
+| ------ | ------------ | ----- | --------- | ------------ |
+| PWR    | LED          | Power | -         | +3.3V rail   |
+| PC13   | LED          | User  | Sink      | PC13         |
+| REST   | Push button  | Reset | Low       | NRST         |
+| BOOT0  | 1-way jumper | Boot  | Low       | BOOT0        |

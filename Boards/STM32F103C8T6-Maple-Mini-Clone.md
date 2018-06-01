@@ -2,7 +2,7 @@
 
 The **Maple Mini Clone** is a Chinse clone of the official [Maple Mini](https://www.leaflabs.com/maple/) originally made by [Leaflabs](https://www.leaflabs.com/). The originial Maple Mini was designed to be used with the standard [Arduino IDE](https://www.arduino.cc/en/Main/software). The official Maple products are no longer supported. The software has since been forked and is maintained under the [STM32duino](http://wiki.stm32duino.com/index.php?title=Main_Page) flag, supporting more boards than the original Maple project.
 
-This board features an `STM32F103C8T6` microcontroller. This board can be bought from Ebay and Aliexpress. Refer to the factsheet below for more information on this board. A more populair alternative to this board is the [Blue Pill](STM32F103C8T6-Blue-Pill).
+This board features an `STM32F103C8T6` microcontroller. This board can be bought from Ebay and Aliexpress. A more populair alternative to this board is the [Blue Pill](STM32F103C8T6-Blue-Pill).
 
 <table>
     <tr>
@@ -53,9 +53,13 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
         <td>+3.3V @ 1000mA</td>
     </tr>
     <tr>
-        <td rowspan="3"><b>Connectivity</b></td>
+        <td rowspan="4"><b>Connectivity</b></td>
         <td>Headers</td>
         <td>2x 1x20 male dupont headers (2.54mm)</td>
+    </tr>
+    <tr>
+        <td>Specific headers</td>
+        <td>None</td>
     </tr>
     <tr>
         <td>Debug</td>
@@ -72,7 +76,7 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br /> 1x User button (<code>PB8</code> & <code>BOOT1</code>)</td>
+        <td>1x Reset button (<code>NRST</code>)<br /> 1x User button (<code>PB8</code> & <code>BOOT0</code>)</td>
     </tr>
     <tr>
         <td rowspan="3"><b>PCB</b></td>
@@ -102,7 +106,7 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
 The upper main header as seen on the top view. Pins are listed in a clock-wise order.
 
 | Pin   | Connected to |
-| ----: | ------------ |
+| ----- | ------------ |
 | Vcc   | +3.3V rail   |
 | GND   | Ground plane |
 | Vbat  | VBAT         |
@@ -129,7 +133,7 @@ The upper main header as seen on the top view. Pins are listed in a clock-wise o
 The lower main header as seen on the top view. Pins are listed in a clock-wise order.
 
 | Pin   | Connected to |
-| ----: | ------------ |
+| ----- | ------------ |
 | 31    | PB12         |
 | 30    | PB13         |
 | 29    | PB14         |
@@ -154,7 +158,7 @@ The lower main header as seen on the top view. Pins are listed in a clock-wise o
 # USB
 
 | Pin   | Connected to |
-| ----: | ------------ |
+| ----- | ------------ |
 | VCC   | Regulator in |
 | D-    | PA11         |
 | D+    | PA12         |
@@ -163,8 +167,8 @@ The lower main header as seen on the top view. Pins are listed in a clock-wise o
 
 # I/O
 
-| Name   | Type        | Use   | Direction | Connected to |
-| ------ | ----------- | ----- | --------- | ------------ |
-| d1=33  | LED         | User  | Source    | PB1          |
-| reset  | Push button | Reset | Low       | NRST         |
-| but=32 | Push button | User  | High      | PB8 & BOOT0  |
+| Name   | Type         | Use   | Direction | Connected to |
+| ------ | ------------ | ----- | --------- | ------------ |
+| d1=33  | LED          | User  | Source    | PB1          |
+| reset  | Push button  | Reset | Low       | NRST         |
+| but=32 | Push button  | User  | High      | PB8 & BOOT0  |

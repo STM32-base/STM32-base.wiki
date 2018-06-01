@@ -1,34 +1,109 @@
+![Blue Pill Variations](assets/boards/STM32F103C8T6_Blue_Pill-4.jpg)
+
+The **Blue Pill** might be one of the most populair Chines development boards featuring an `STM32F103C8T6` microcontroller. This board is an improved clone of the Maple Mini board. It is also a [version](STM32F051C8T6-Blue-Pill) available with an `STM32F051C8T6` microcontroller. It got its name from a [forum post](http://www.stm32duino.com/viewtopic.php?f=28&t=117&hilit=blue+pill) at the STM32duino forums and is a reference to the movie [The Matrix](https://www.imdb.com/title/tt0133093/). This board can be bought from Ebay and Aliexpress.
+
+_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
+
+_Warning: This board may have a wrong value of resistor on the USB D+ pin. Instead of a 1.5kΩ it has either a 10kΩ or 4.7kΩ resistor. This can be solved by replacing the resistor with the right value._
+
+<table>
+    <tr>
+        <td rowspan="6"><b>Microcontroller</b></td>
+        <td>Part</td>
+        <td>STM32F103C8T6</td>
+    </tr>
+    <tr>
+        <td>Package</td>
+        <td>LQFP48</td>
+    </tr>
+    <tr>
+        <td>Core</td>
+        <td>Cortex-M3</td>
+    </tr>
+    <tr>
+        <td>FLASH</td>
+        <td>64KB</td>
+    </tr>
+    <tr>
+        <td>SRAM</td>
+        <td>20KB</td>
+    </tr>
+    <tr>
+        <td>Max. Clock Speed</td>
+        <td>72MHz</td>
+    </tr>
+    <tr>
+        <td rowspan="2"><b>Crystals</b></td>
+        <td>HSE (High Speed External)</td>
+        <td>8MHz</td>
+    </tr>
+    <tr>
+        <td>LSE (Low Speed External)</td>
+        <td>32.768kHz</td>
+    </tr>
+    <tr>
+        <td rowspan="3"><b>Power</b></td>
+        <td>Sources</td>
+        <td><code>3V3</code> pin (+3.3V) <br /> USB connector (+5V) <br /> <code>5V</code> pin (+5V)</td>
+    </tr>
+    <tr>
+        <td>Regulator</td>
+        <td><a href="http://www.txsemi.com/Upload/TX6211B_V12-11264794020.pdf">TX6211B (designator: DE=A1D)</a></td>
+    </tr>
+    <tr>
+        <td>Output</td>
+        <td>+3.3V @ 300mA</td>
+    </tr>
+    <tr>
+        <td rowspan="4"><b>Connectivity</b></td>
+        <td>Headers</td>
+        <td>2x 1x20 male dupont headers (2.54mm)</td>
+    </tr>
+    <tr>
+        <td>Specific headers</td>
+        <td>None</td>
+    </tr>
+    <tr>
+        <td>Debug</td>
+        <td>SWD (1x4 male dupont (2.54mm))</td>
+    </tr>
+    <tr>
+        <td>USB</td>
+        <td>Micro</td>
+    </tr>
+    <tr>
+        <td rowspan="2"><b>I/O</b></td>
+        <td>LEDs</td>
+        <td>1x Power LED (+3.3V)<br />1x User controllable LED (<code>PC13</code>)</td>
+    </tr>
+    <tr>
+        <td>Buttons, switches and jumpers</td>
+        <td>1x Reset button (<code>NRST</code>)<br />2x 2-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)</td>
+    </tr>
+    <tr>
+        <td rowspan="3"><b>PCB</b></td>
+        <td>Colour</td>
+        <td>Blue</td>
+    </tr>
+    <tr>
+        <td>Size</td>
+        <td>53mm x 23mm</td>
+    </tr>
+    <tr>
+        <td>Mounting</td>
+        <td>Breadboard</td>
+    </tr>
+</table>
+
+# Pictures
+
 ![Blue Pill](assets/boards/STM32F103C8T6_Blue_Pill-1.jpg)
 
-The **Blue Pill** might be one of the most populair Chinese development boards featuring a `STM32F103C8T6` microcontroller. This board can be bought from Ebay and Aliexpress. It got its name from a [forum post](http://www.stm32duino.com/viewtopic.php?f=28&t=117&hilit=blue+pill) at the STM32duino forums.
+![Blue Pill Top view](assets/boards/STM32F103C8T6_Blue_Pill-2.jpg)
 
-# Microcontroller
+![Blue Pill Bottom view](assets/boards/STM32F103C8T6_Blue_Pill-3.jpg)
 
-This board features an `STM32F103C8T6` microcontroller in an LQFP48 package. Refer to the table below for more information on this specific device.
-
-| Device           | STM32F103C8T6 |
-| ---------------- | ------------- |
-| Package          | LQFP48        |
-| Core             | Cortex-M3     |
-| FLASH            | 64KB          |
-| SRAM             | 20KB          |
-| Max. Clock Speed | 72MHz         |
-
-## Crystals
-
-This board features a HSE (High Speed External) crystal and a LSE (Low Speed External) crystal. The HSE oscillates at a frequency of 8MHz. The LSE crystal oscillates at a frequency of 32.768kHz.
-
-# Power
-
-This board has [TX Electronics TX6211B (designator: DE=A1D)](http://www.txsemi.com/Upload/TX6211B_V12-11264794020.pdf) voltage regulator capable of providing +3.3V at 300mA. It can be powered through USB via the Micro-USB connector or via one of the +5V pins. Alternatively, this board can be powered directly via a +3.3V power source.
-
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There are no protection diodes in place. This means you can not power the board through USB and a 5 volt power supply at the same time._
-
-# Features
-
-## Connectivity
-
-### Header 1
+# Header 1
 
 The upper main header as seen on the top view. Pins are listed in a clock-wise order.
 
@@ -55,7 +130,7 @@ The upper main header as seen on the top view. Pins are listed in a clock-wise o
 | C13   | PC13         |
 | VB    | VBAT         |
 
-### Header 2
+# Header 2
 
 The lower main header as seen on the top view. Pins are listed in a clock-wise order.
 
@@ -82,9 +157,7 @@ The lower main header as seen on the top view. Pins are listed in a clock-wise o
 | B13   | PB13         |
 | B12   | PB12         |
 
-### Micro-USB
-
-_Warning: The +5V pin is directly connected to the +5V pins on the headers. Do not use USB power while connected to an external power supply._
+# USB
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -94,7 +167,7 @@ _Warning: The +5V pin is directly connected to the +5V pins on the headers. Do n
 | ID    | N.C.         |
 | GND   | Ground plane |
 
-### SWD Header
+# SWD
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -103,31 +176,12 @@ _Warning: The +5V pin is directly connected to the +5V pins on the headers. Do n
 | DIO   | PA13         |
 | 3V3   | +3.3V rail   |
 
-## LEDs
+# I/O
 
-| Name | Use   | Remarks |
-| ---- | ----: | ------- |
-| PWR  | Power | Indicates power on the +3.3V rail. |
-| PC13 | USER1 | User controlable, connected to PC13. |
-
-## Buttons, switches and jumpers
-
-| Name  | Device       | Type         | Use |
-| ----- | ------------ | ------------ | --- |
-| RESET | Reset button | Push button  | Resets the device by pulling NRST low. |
-|     - | BOOT0 jumper | 3-way jumper | Used to select boot mode. |
-|     - | BOOT1 jumper | 3-way jumper | Used to select boot mode. |
-
-# PCB
-
-The PCB has a blue solder mask. Its size is 53mm by 23mm, excluding headers and connectors. The PCB has no mounting holes. However, it fits in a breadboard.
-
-# Pictures
-
-![Blue Pill](assets/boards/STM32F103C8T6_Blue_Pill-1.jpg)
-
-![Blue Pill Top view](assets/boards/STM32F103C8T6_Blue_Pill-2.jpg)
-
-![Blue Pill Bottom view](assets/boards/STM32F103C8T6_Blue_Pill-3.jpg)
-
-![Blue Pill Variations](assets/boards/STM32F103C8T6_Blue_Pill-4.jpg)
+| Name   | Type         | Use   | Direction | Connected to |
+| ------ | ------------ | ----- | --------- | ------------ |
+| PWR    | LED          | Power | -         | +3.3V        |
+| PC13   | LED          | User  | Sink      | PC13         |
+| RESET  | Push button  | Reset | Low       | NRST         |
+| -      | 2-way jumper | Boot  | -         | BOOT0        |
+| -      | 2-way jumper | Boot  | -         | BOOT1        |
