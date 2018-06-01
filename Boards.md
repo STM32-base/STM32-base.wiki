@@ -10,6 +10,8 @@ Every board page contains a small introduction on the board itself with some bac
 
 # STM32F1 boards
 
+ * [STM32F103C8T6 - Blue Header](STM32F103C8T6-Blue-Header)
  * [STM32F103C8T6 - Blue Pill](STM32F103C8T6-Blue-Pill)
+ * [STM32F103C8T6 - Green Board](STM32F103C8T6-Green-Board)
  * [STM32F103C8T6 - Maple Mini Clone](STM32F103C8T6-Maple-Mini-Clone)
  * [STM32F103C8T6 - RobotDyn Black Pill](STM32F103C8T6-RobotDyn-Black-Pill)

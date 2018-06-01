@@ -40,9 +40,9 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
         <td>None</td>
     </tr>
     <tr>
-        <td rowspan="3"><b>Power</b></td>
+        <td rowspan="4"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>Vcc</code> pin (+3.3V) <br /> USB connector (+5V) <br /> <code>Vin</code> pin (+15V max.)</td>
+        <td><code>Vcc</code> pin (+3.3V) <br> USB connector (+5V) <br> <code>Vin</code> pin (+15V max.)</td>
     </tr>
     <tr>
         <td>Regulator</td>
@@ -53,12 +53,16 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
         <td>+3.3V @ 1000mA</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Connectivity</b></td>
-        <td>Headers</td>
-        <td>2x 1x20 male dupont headers (2.54mm)</td>
+        <td>Battery holder</td>
+        <td>No</td>
     </tr>
     <tr>
-        <td>Specific headers</td>
+        <td rowspan="4"><b>Connectivity</b></td>
+        <td>Headers</td>
+        <td>2x 1x20 male dupont (2.54mm)</td>
+    </tr>
+    <tr>
+        <td>Specific</td>
         <td>None</td>
     </tr>
     <tr>
@@ -76,7 +80,7 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br /> 1x User button (<code>PB8</code> & <code>BOOT0</code>)</td>
+        <td>1x Reset button (<code>NRST</code>)<br> 1x User button (<code>PB8</code> & <code>BOOT0</code>)</td>
     </tr>
     <tr>
         <td rowspan="3"><b>PCB</b></td>

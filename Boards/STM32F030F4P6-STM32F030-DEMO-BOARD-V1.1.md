@@ -42,9 +42,9 @@ _Note: Because the `STM32F030F4P6` does not support USB, only the power pins on 
         <td>None</td>
     </tr>
     <tr>
-        <td rowspan="3"><b>Power</b></td>
+        <td rowspan="4"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br />USB connector (+5V)<br /><code>5V</code> pin (+5V)</td>
+        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
     </tr>
     <tr>
         <td>Regulator</td>
@@ -55,12 +55,16 @@ _Note: Because the `STM32F030F4P6` does not support USB, only the power pins on 
         <td>+3.3V @ 1000mA</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Connectivity</b></td>
-        <td>Headers</td>
-        <td>2x 1x11 male dupont headers (2.54mm)</td>
+        <td>Battery holder</td>
+        <td>No</td>
     </tr>
     <tr>
-        <td>Specific headers</td>
+        <td rowspan="4"><b>Connectivity</b></td>
+        <td>Headers</td>
+        <td>2x 1x11 male dupont (2.54mm)</td>
+    </tr>
+    <tr>
+        <td>Specific</td>
         <td>Serial (1x4 male dupont (2.54mm))</td>
     </tr>
     <tr>
@@ -74,11 +78,11 @@ _Note: Because the `STM32F030F4P6` does not support USB, only the power pins on 
     <tr>
         <td rowspan="2"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br />1x User controllable LED (<code>PA4</code>)</td>
+        <td>1x Power LED (+3.3V)<br>1x User controllable LED (<code>PA4</code>)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br />1x 2-way jumper (<code>BOOT0</code>)</td>
+        <td>1x Reset button (<code>NRST</code>)<br>1x 2-way jumper (<code>BOOT0</code>)</td>
     </tr>
     <tr>
         <td rowspan="3"><b>PCB</b></td>

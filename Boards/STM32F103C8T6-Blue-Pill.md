@@ -42,9 +42,9 @@ _Warning: This board may have a wrong value of resistor on the USB D+ pin. Inste
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="3"><b>Power</b></td>
+        <td rowspan="4"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V) <br /> USB connector (+5V) <br /> <code>5V</code> pin (+5V)</td>
+        <td><code>3V3</code> pin (+3.3V) <br> USB connector (+5V) <br> <code>5V</code> pin (+5V)</td>
     </tr>
     <tr>
         <td>Regulator</td>
@@ -55,12 +55,16 @@ _Warning: This board may have a wrong value of resistor on the USB D+ pin. Inste
         <td>+3.3V @ 300mA</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Connectivity</b></td>
-        <td>Headers</td>
-        <td>2x 1x20 male dupont headers (2.54mm)</td>
+        <td>Battery holder</td>
+        <td>No</td>
     </tr>
     <tr>
-        <td>Specific headers</td>
+        <td rowspan="4"><b>Connectivity</b></td>
+        <td>Headers</td>
+        <td>2x 1x20 male dupont (2.54mm)</td>
+    </tr>
+    <tr>
+        <td>Specific</td>
         <td>None</td>
     </tr>
     <tr>
@@ -74,11 +78,11 @@ _Warning: This board may have a wrong value of resistor on the USB D+ pin. Inste
     <tr>
         <td rowspan="2"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br />1x User controllable LED (<code>PC13</code>)</td>
+        <td>1x Power LED (+3.3V)<br>1x User controllable LED (<code>PC13</code>)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br />2x 2-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)</td>
+        <td>1x Reset button (<code>NRST</code>)<br>2x 2-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)</td>
     </tr>
     <tr>
         <td rowspan="3"><b>PCB</b></td>
