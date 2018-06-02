@@ -1,4 +1,4 @@
-![STM32 Mini V2.0](STM32F103RCT6_STM32_Mini_V2.0-1.jpg)
+![STM32 Mini V2.0](assets/boards/STM32F103RCT6_STM32_Mini_V2.0-1.jpg)
 
 The **STM32 Mini V2.0** is a chinese development board featuring an `STM32F103RCT6` microcontroller. It can be bought from Ebay and Aliexpress.
 
@@ -103,11 +103,11 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
 
 # Pictures
 
-![STM32 Mini V2.0](STM32F103RCT6_STM32_Mini_V2.0-1.jpg)
+![STM32 Mini V2.0](assets/boards/STM32F103RCT6_STM32_Mini_V2.0-1.jpg)
 
-![STM32 Mini V2.0 Top view](STM32F103RCT6_STM32_Mini_V2.0-2.jpg)
+![STM32 Mini V2.0 Top view](assets/boards/STM32F103RCT6_STM32_Mini_V2.0-2.jpg)
 
-![STM32 Mini V2.0 Bottom view](STM32F103RCT6_STM32_Mini_V2.0-3.jpg)
+![STM32 Mini V2.0 Bottom view](assets/boards/STM32F103RCT6_STM32_Mini_V2.0-3.jpg)
 
 # Header 1
 

@@ -1,4 +1,4 @@
-![Generic Board](STM32F103RET6_Generic_Board-1.jpg)
+![Generic Board](assets/boards/STM32F103RET6_Generic_Board-1.jpg)
 
 This generic board comes in three different forms, one with an [`STM32F103RBT6`](STM32103RBT6-Generic-Board) microcontroller, one with an [`STM32F103RCT6`](STM32F103RCT6-Generic-Board) microcontroller and one with an `STM32F103RET6` microcontroller. These boards can be bought from Ebay and Aliexpress.
 
@@ -103,11 +103,11 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
 
 # Pictures
 
-![Generic Board](STM32F103RET6_Generic_Board-1.jpg)
+![Generic Board](assets/boards/STM32F103RET6_Generic_Board-1.jpg)
 
-![Generic Board Top view](STM32F103RET6_Generic_Board-2.jpg)
+![Generic Board Top view](assets/boards/STM32F103RET6_Generic_Board-2.jpg)
 
-![Generic Board Bottom view](STM32F103RET6_Generic_Board-3.jpg)
+![Generic Board Bottom view](assets/boards/STM32F103RET6_Generic_Board-3.jpg)
 
 # Header 1
 

@@ -1,4 +1,4 @@
-![Euse Board](STM32F103RCT6_Euse_Board-1.jpg)
+![Euse Board](assets/boards/STM32F103RCT6_Euse_Board-1.jpg)
 
 The **Euse Board** is a Chinese development board featuring an `STM32F103RCT6` microcontroller. It can be bought from Ebay and Aliexpress.
 
@@ -103,11 +103,11 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
 
 # Pictures
 
-![Euse Board](STM32F103RCT6_Euse_Board-1.jpg)
+![Euse Board](assets/boards/STM32F103RCT6_Euse_Board-1.jpg)
 
-![Euse Board Top view](STM32F103RCT6_Euse_Board-2.jpg)
+![Euse Board Top view](assets/boards/STM32F103RCT6_Euse_Board-2.jpg)
 
-![Euse Board Bottom view](STM32F103RCT6_Euse_Board-3.jpg)
+![Euse Board Bottom view](assets/boards/STM32F103RCT6_Euse_Board-3.jpg)
 
 # Header 1
 
