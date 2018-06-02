@@ -74,13 +74,17 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
         <td>Mini-B</td>
     </tr>
     <tr>
-        <td rowspan="2"><b>I/O</b></td>
+        <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
         <td>1x User controllable LED (<code>PB1</code>)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
         <td>1x Reset button (<code>NRST</code>)<br> 1x User button (<code>PB8</code> & <code>BOOT0</code>)</td>
+    </tr>
+    <tr>
+        <td>Other devices</td>
+        <td>None</td>
     </tr>
     <tr>
         <td rowspan="3"><b>PCB</b></td>

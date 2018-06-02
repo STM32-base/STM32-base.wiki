@@ -15,3 +15,6 @@ Every board page contains a small introduction on the board itself with some bac
  * [STM32F103C8T6 - Green Board](STM32F103C8T6-Green-Board)
  * [STM32F103C8T6 - Maple Mini Clone](STM32F103C8T6-Maple-Mini-Clone)
  * [STM32F103C8T6 - RobotDyn Black Pill](STM32F103C8T6-RobotDyn-Black-Pill)
+ * [STM32F103C8T6 - STM32 Smart V2.0](STM32F103C8T6-STM32-Smart-V2.0)
+ * [STM32F103C8T6 - Strange Thing](STM32F103C8T6-Strange-Thing)
+ * [STM32F103C8T6 - Ugly Board](STM32F103C8T6-Ugly-Board)

@@ -72,13 +72,17 @@ The **RobotDyn Black Pill** is a variation on the better known [Blue Pill](STM32
         <td>Micro</td>
     </tr>
     <tr>
-        <td rowspan="2"><b>I/O</b></td>
+        <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
         <td>1x Power LED (+3.3V)<br>1x User controllable LED (<code>PC13</code>)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
         <td>1x Reset button (<code>NRST</code>)<br>2x 2-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)</td>
+    </tr>
+    <tr>
+        <td>Other devices</td>
+        <td>None</td>
     </tr>
     <tr>
         <td rowspan="3"><b>PCB</b></td>

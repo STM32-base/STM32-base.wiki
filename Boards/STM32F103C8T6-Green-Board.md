@@ -72,13 +72,17 @@ The **Green Board** is a larger Chinese development board featuring an `STM32F10
         <td>Micro</td>
     </tr>
     <tr>
-        <td rowspan="2"><b>I/O</b></td>
+        <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
         <td>1x Power LED (+5V)<br>2x User controllable LED (<code>PB0</code>, <code>PB1</code>)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
         <td>1x Reset button (<code>NRST</code>)<br>1x 1-way jumper (<code>BOOT0</code>)</td>
+    </tr>
+    <tr>
+        <td>Other devices</td>
+        <td>None</td>
     </tr>
     <tr>
         <td rowspan="3"><b>PCB</b></td>

@@ -74,13 +74,17 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
         <td>Mini</td>
     </tr>
     <tr>
-        <td rowspan="2"><b>I/O</b></td>
+        <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
         <td>1x Power LED (+3.3V)<br>1x User controllable LED (<code>PB8</code>)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
         <td>1x Reset button (<code>NRST</code>)<br>1x 1-way jumper (<code>BOOT0</code>)</td>
+    </tr>
+    <tr>
+        <td>Other devices</td>
+        <td>None</td>
     </tr>
     <tr>
         <td rowspan="3"><b>PCB</b></td>
