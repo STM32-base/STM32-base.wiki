@@ -86,7 +86,7 @@ _Note: The VDDA and VBAT pins are connected together._
     </tr>
     <tr>
         <td>Other devices</td>
-        <td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/doc0180.pdf">AT24C04 (4K EEPROM)</a></td>
+        <td><a href="http://ww1.microchip.com/downloads/en/DeviceDoc/doc0180.pdf">Atmel AT24C04 (4K EEPROM)</a></td>
     </tr>
     <tr>
         <td rowspan="3"><b>PCB</b></td>
@@ -231,7 +231,7 @@ _Note: The VDDA and VBAT pins are connected together._
 | S2     | Push button  | User  | Low       | PA0          |
 | -      | 2-way-jumper | Boot  | -         | BOOT0        |
 
-# IC - AT24C04 (4K EEPROM)
+# IC - Atmel AT24C04 (4K EEPROM)
 
 | Pin   | Connected to |
 | ----: | ------------ |
