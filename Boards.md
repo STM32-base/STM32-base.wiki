@@ -29,3 +29,7 @@ Every board page contains a small introduction on the board itself with some bac
  * [STM32F103ZET6 - CZ miniSTM32F103ZE-EK](STM32F103ZET6-CZ-miniSTM32F103ZE-EK)
  * [STM32F103ZET6 - Euse M3 DEMO](STM32F103ZET6-Euse-M3-DEMO)
  * [STM32F103ZET6 - vcc-gnd.com XLarge](STM32F103ZET6-VCC-GND-XLarge)
+
+ # STM32F2 boards
+
+ * [STM32F205RBT6 - Waveshare CorexxxR](STM32F205RBT6-Waveshare-CorexxxR)

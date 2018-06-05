@@ -4,7 +4,6 @@ The **vcc-gnd.com XLarge** board is a generic board features an `STM32F103ZET6` 
 
 _Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
 
-
 <table>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
