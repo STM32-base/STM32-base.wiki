@@ -25,3 +25,7 @@ Every board page contains a small introduction on the board itself with some bac
  * [STM32F103RET6 - Generic Board](STM32F103RET6-Generic-Board)
  * [STM32F103VCT6 - vcc-gnd.com Medium](STM32F103VCT6-VCC-GND-Medium)
  * [STM32F103VCT6 - vcc-gnd.com Small](STM32F103VCT6-VCC-GND-Small)
+ * [STM32F103VET6 - CZ miniSTM32F103VE-EK](STM32F103VET6-CZ-miniSTM32F103VE-EK)
+ * [STM32F103ZET6 - CZ miniSTM32F103ZE-EK](STM32F103ZET6-CZ-miniSTM32F103ZE-EK)
+ * [STM32F103ZET6 - Euse M3 DEMO](STM32F103ZET6-Euse-M3-DEMO)
+ * [STM32F103ZET6 - vcc-gnd.com XLarge](STM32F103ZET6-VCC-GND-XLarge)

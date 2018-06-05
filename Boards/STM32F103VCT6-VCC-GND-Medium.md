@@ -67,7 +67,7 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
     </tr>
     <tr>
         <td>Debug</td>
-        <td>SWD (1x4 male dupont (2.54mm)))</td>
+        <td>SWD (1x4 male dupont (2.54mm))</td>
     </tr>
     <tr>
         <td>USB</td>
