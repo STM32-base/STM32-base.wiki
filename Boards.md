@@ -33,3 +33,11 @@ Every board page contains a small introduction on the board itself with some bac
  # STM32F2 boards
 
  * [STM32F205RBT6 - Waveshare CorexxxR](STM32F205RBT6-Waveshare-CorexxxR)
+
+# STM32F4 boards
+
+ * [STM32F407VET6 - Euse M4 DEMO](STM32F407VET6-Euse-M4-DEMO-Medium)
+ * [STM32F407VET6 - STM32 F4VE V2.0](STM32F407VET6-STM32-F4VE-V2.0)
+ * [STM32F407VET6 - vcc-gnd.com Small](STM32F407VET6-VCC-GND-Small)
+ * [STM32F407ZGT6 - Euse M4 DEMO](STM32F407ZGT6-Euse-M4-DEMO-Large)
+ * [STM32F407ZGT6 - vcc-gnd.com Large](STM32F407ZGT6-VCC-GND-Large)

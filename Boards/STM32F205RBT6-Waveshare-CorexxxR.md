@@ -99,16 +99,6 @@ The **Waveshare CorexxxR** board is a development board made by [Waveshare](http
     </tr>
 </table>
 
-| VBUS LED | LED        | Power | -         | +5V rail     |
-| PWR LED | LED         | Power | -         | +3.3V rail   |
-| RESET  | Push button  | Reset | Low       | NRST         |
-| BOOT CONFIG | 2-way slide switch | Boot | -     | BOOT0        |
-| -      | 3-way slide switch | Power | -   | Selects which power source to use (USB, 5VIN or +3.3V directly) |
-| VBAT 3.3 | 1-way jumper | Power | - | Jumper to connect VBAT to the +3.3V rail |
-| OTG JMP | 1-way jumper | USB | - | Connects PC1 to PWR OUT |
-| OTG JMP | 1-way jumper | USB | - | Connects PC2 to FLG |
-| OTG JMP | 1-way jumper | USB | - | Connects PA9 to VBUS |
-
 # Pictures
 
 ![STM32F205RBT6 Waveshare CorexxxR](assets/boards/STM32F205RBT6_Waveshare_CorexxxR-1.jpg)
