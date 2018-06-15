@@ -1,6 +1,4 @@
-This page contains a list of STM32 development boards, both Chinese and official.
-
-Every board page contains a small introduction on the board itself with some background information with a large table (factsheet) containing all kinds of useful information on the board itself. Then there are generally three pictures of the board (perspective, top and bottom view). After the pictures are some tables describing the headers, connectors and I/O (LEDs, buttons, ...).
+This page contains a list links to STM32 development board pages. This list contains both Chinese boards and official boards. The board pages contain one main table with different groups of information on the board. Then follow three pictures of the board (perspective, top view and bottom view). After the pictures, the pinouts of the different headers and connectors are listed as tables. Click [here](#stm32f0-boards) to jump to the boards list.
 
 # STM32F0 boards
 
@@ -10,6 +8,7 @@ Every board page contains a small introduction on the board itself with some bac
 
 # STM32F1 boards
 
+ * [STM32F103C8T6 - Black Board](STM32F103C8T6-Black-Board)
  * [STM32F103C8T6 - Blue Header](STM32F103C8T6-Blue-Header)
  * [STM32F103C8T6 - Blue Pill](STM32F103C8T6-Blue-Pill)
  * [STM32F103C8T6 - Green Board](STM32F103C8T6-Green-Board)
@@ -19,9 +18,11 @@ Every board page contains a small introduction on the board itself with some bac
  * [STM32F103C8T6 - Strange Thing](STM32F103C8T6-Strange-Thing)
  * [STM32F103C8T6 - Ugly Board](STM32F103C8T6-Ugly-Board)
  * [STM32F103RBT6 - Generic Board](STM32F103RBT6-Generic-Board)
+ * [STM32F103RBT6 - vcc-gnd.com](STM32F103RBT6-VCC-GND)
  * [STM32F103RCT6 - Euse Board](STM32F103RCT6-Euse-Board)
  * [STM32F103RCT6 - Generic Board](STM32F103RCT6-Generic-Board)
  * [STM32F103RCT6 - STM32 Mini V2.0](STM32F103RCT6-STM32-Mini-V2.0)
+ * [STM32F103RCT6 - STM32F103RCT6 V1.0](STM32F103RCT6-STM32F103RCT6_V1.0)
  * [STM32F103RET6 - Generic Board](STM32F103RET6-Generic-Board)
  * [STM32F103VCT6 - vcc-gnd.com Medium](STM32F103VCT6-VCC-GND-Medium)
  * [STM32F103VCT6 - vcc-gnd.com Small](STM32F103VCT6-VCC-GND-Small)

@@ -281,7 +281,6 @@ The right main header as seen on the top view. Pins listed in a clock-wise order
 
 # TFT
 
-
 | Pin   | Connected to |
 | ----: | ------------ |
 | GND   | Ground plane |
@@ -316,6 +315,7 @@ The right main header as seen on the top view. Pins listed in a clock-wise order
 | PD10  | PD10         |
 | PE1   | PE1          |
 | GND   | Ground plane |
+
 # NRF2401
 
 | Pin   | Connected to |
