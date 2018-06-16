@@ -57,7 +57,7 @@
     </tr>
     <tr>
         <td>Regulator</td>
-        <td><a href="http://www.txsemi.com/Upload/TX6211B_V12-11264794020.pdf">TX6211B (designator: DE=A1D)</a></td></td>
+        <td><a href="http://www.txsemi.com/Upload/TX6211B_V12-11264794020.pdf">TX6211B (designator: DE=A1D)</a></td>
     </tr>
     <tr>
         <td>Output</td>

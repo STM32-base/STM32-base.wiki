@@ -193,7 +193,7 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 
 # Header 2
 
-The right main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
+The lower main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
