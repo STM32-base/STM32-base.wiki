@@ -1,12 +1,21 @@
 ![F0 Blue Pill](assets/boards/STM32F051C8T6_Blue_Pill-1.jpg)
 
-The **F0 Blue Pill** is a small Chinese development board very similar to the [Blue Pill](STM32F103C8T6-Blue-Pill). It has the same dimensions and looks very similar. However, instead of an `STM32F103C8T6` this board features an `STM32F051C8T6` microcontroller. This board can be bought from Ebay and Aliexpress.
-
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
-
-_Note: Because the `STM32F051C8T6` does not support USB, only the power pins on the USB connector are connected._
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>F0 Blue Pill</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td>Unknown</td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -42,13 +51,21 @@ _Note: Because the `STM32F051C8T6` does not support USB, only the power pins on 
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V) <br> USB connector (+5V) <br> <code>5V</code> pin (+5V)</td>
+        <td><code>3.3</code> pin (+3.3V)<br><code>5V</code> pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
-        <td><a href="https://www.torexsemi.com/file/xc6204/XC6204-XC6205.pdf">XC6204 (designator: 4A2D)</a></td>
+        <td>Regulator: brand</td>
+        <td><a href="https://www.torexsemi.com/">Torex Semiconductior</a></td>
+    </tr>
+    <tr>
+        <td>Regulator: part</td>
+        <td><a href="https://www.torexsemi.com/file/xc6204/XC6204-XC6205.pdf">XC6204 (4A2D)</a></td>
+    </tr>
+    <tr>
+        <td>Regulator: package</td>
+        <td>SOT753</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -73,16 +90,16 @@ _Note: Because the `STM32F051C8T6` does not support USB, only the power pins on 
     </tr>
     <tr>
         <td>USB</td>
-        <td>Micro (power only)</td>
+        <td>Micro (+5V power only)</td>
     </tr>
     <tr>
         <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br>1x User controllable LED (<code>PC13</code>)</td>
+        <td>Power LED (<b>PWR</b>, +3.3V)<br>User LED (<b>PC13</b>, <code>PC13</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x 1-way jumper (<code>BOOT0</code>)</td>
+        <td>Reset button (<b>REST</b>, <code>NRST</code>, active low)<br>1-way jumper (<b>BOOT0</b>, <code>BOOT0</code>, active low)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -100,6 +117,16 @@ _Note: Because the `STM32F051C8T6` does not support USB, only the power pins on 
     <tr>
         <td>Mounting</td>
         <td>Breadboard</td>
+    </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Note:</b> Because the <code>STM32F051C8T6</code> does not support USB, only the power pins on the USB connector are connected.</li>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+                <li><b>Trivia:</b> This board is very similar to the "original" <a href="https://github.com/ThomasGravekamp/STM32-base/wiki/STM32F103C8T6-Blue-Pill">Blue Pill</a> board. It has the same dimensions and looks very similar. However, instead of an <code>STM32F103C8T6</code> this board features an <code>STM32F051C8T6</code> microcontroller.</li>
+            </ul>
+        </td>
     </tr>
 </table>
 
@@ -183,12 +210,3 @@ The lower main header as seen on the top view. Pins listed in a clock wise order
 | CLK   | PA14         |
 | DIO   | PA13         |
 | 3.3   | +3.3V rail   |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| PWR    | LED          | Power | -         | +3.3V rail   |
-| PC13   | LED          | User  | Sink      | PC13         |
-| REST   | Push button  | Reset | Low       | NRST         |
-| BOOT0  | 1-way jumper | Boot  | Low       | BOOT0        |

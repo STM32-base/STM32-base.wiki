@@ -32,5 +32,5 @@ As stated in the projects main [README.md](https://github.com/ThomasGravekamp/ST
 
 That is the reason I've tried to document all the things I learnt while setting up the open source toolchain myself. I hope this repository and its wiki are helpful to those interested in programming the STM32 with an open source toolchain and to those who want to know how the underlaying systems work.
 
-My name is Thomas Gravekamp. At this moment, I'm the only contributor to this project. To learn more about me and the things I do, visit my website at [thomas-gravekamp.nl](https://thomas-gravekamp.nl/).
+My name is Thomas Gravekamp. At this moment, I'm the only contributor to this project. To learn more about me and the things I do, visit my website at [thomas-gravekamp.nl](https://thomas-gravekamp.nl/). I am in no way affiliated with ST Microelectronics.
 

@@ -1,12 +1,21 @@
 ![STM32F030 DEMO BOARD V1.1](assets/boards/STM32F030F4P6_STM32F030_DEMO_BOARD_V1.1-4.jpg)
 
-The **STM32F030 DEMO BOARD V1.1** is a small Chinese development board featuring an `STM32F030F4P6` microcontroller. The `STM32F030F4P6` is the smallest device available in the STM32 family when it comes to pin count.
-
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
-
-_Note: Because the `STM32F030F4P6` does not support USB, only the power pins on the USB connector are connected._
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>STM32F030 DEMO BOARD V1.1</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td>Unknown</td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -42,13 +51,21 @@ _Note: Because the `STM32F030F4P6` does not support USB, only the power pins on 
         <td>None</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td><code>3V3</code> pin (+3.3V)<br><code>5V</code> pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator: brand</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator: part</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator: package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -73,16 +90,16 @@ _Note: Because the `STM32F030F4P6` does not support USB, only the power pins on 
     </tr>
     <tr>
         <td>USB</td>
-        <td>Micro (power only)</td>
+        <td>Micro (+5V power only)</td>
     </tr>
     <tr>
         <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br>1x User controllable LED (<code>PA4</code>)</td>
+        <td>Power LED (+3.3V)<br>User LED (<code>PA4</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x 2-way jumper (<code>BOOT0</code>)</td>
+        <td>Reset button (<code>NRST</code>, active low)<br>2-way jumper (<code>BOOT0</code>)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -100,6 +117,15 @@ _Note: Because the `STM32F030F4P6` does not support USB, only the power pins on 
     <tr>
         <td>Mounting</td>
         <td>4 mounting holes (M3)</td>
+    </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Note:</b> Because the <code>STM32F030F4P6</code> does not support USB, only the power pins on the USB connector are connected.</li>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
     </tr>
 </table>
 
@@ -174,13 +200,3 @@ The lower main header as seen on the top view. Pins listed in a clock-wise order
 | DIO   | PA13         |
 | CLK   | PA14         |
 | GND   | Ground plane |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| -      | LED          | Power | -         | +3.3V rail   |
-| -      | LED          | User  | Sink      | PA4          |
-| -      | Push button  | Reset | Low       | NRST         |
-| -      | 2-way jumper | BOOT0 | -         | BOOT0        |
-

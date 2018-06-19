@@ -1,12 +1,21 @@
 ![LC Technology](assets/boards/STM32F051C8T6_LC_Technology-1.jpg)
 
-The **LC Technology STM32F051C8T6** is a development board manufactured by [Shenzhen LC Technology](http://www.chinalctech.com/). This board features an `STM32F051C8T6` microcontroller. This board can be bought from Ebay and Aliexpress.
-
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
-
-_Note: Because the `STM32F051C8T6` does not support USB, only the power pins on the USB connector are connected._
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>LC Technology STM32F051C8T6</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td><a href="http://www.chinalctech.com/">Shenzhen LC Technology Co., Ltd.</a></td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -42,13 +51,21 @@ _Note: Because the `STM32F051C8T6` does not support USB, only the power pins on 
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V) <br> USB connector (+5V) <br> <code>5V</code> pin (+5V)</td>
+        <td><code>3.3V</code> pin (+3.3V)<br><code>5V</code> pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator: brand</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator: part</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator: package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -73,16 +90,16 @@ _Note: Because the `STM32F051C8T6` does not support USB, only the power pins on 
     </tr>
     <tr>
         <td>USB</td>
-        <td>Mini (power only)</td>
+        <td>Mini (+5V power only)</td>
     </tr>
     <tr>
         <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br>1x User controllable LED (<code>PC13</code>)</td>
+        <td>Power LED (<b>D1</b>, +3.3V)<br>User LED (<b>D2</b>, <code>PC13</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x 1-way jumper (<code>BOOT0</code>)</td>
+        <td>Reset button (<code>NRST</code>, active low)<br>2-way jumper (<code>BOOT0</code>)<br>2-way jumper (<code>BOOT1</code>)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -100,6 +117,15 @@ _Note: Because the `STM32F051C8T6` does not support USB, only the power pins on 
     <tr>
         <td>Mounting</td>
         <td>2x mounting hole (M4)</td>
+    </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Note:</b> Because the <code>STM32F051C8T6</code> does not support USB, only the power pins on the USB connector are connected.</li>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
     </tr>
 </table>
 
@@ -195,13 +221,3 @@ The lower main header as seen on the top view. Pins listed in a clock-wise order
 | TX    | PA9          |
 | RX    | PA10         |
 | GND   | Ground plane |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| D1     | LED          | Power | -         | +3.3V rail   |
-| D2     | LED          | User  | Sink      | PC13         |
-| -      | Push button  | Reset | Low       | NRST         |
-| -      | 2-way jumper | Boot  | -         | BOOT0        |
-| -      | 2-way jumper | Boot  | -         | BOOT1        |
