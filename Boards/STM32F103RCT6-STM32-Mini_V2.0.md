@@ -1,10 +1,21 @@
 ![STM32 Mini V2.0](assets/boards/STM32F103RCT6_STM32_Mini_V2.0-1.jpg)
 
-The **STM32 Mini V2.0** is a chinese development board featuring an `STM32F103RCT6` microcontroller. It can be bought from Ebay and Aliexpress.
-
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>STM32 Mini V2.0</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td>Unknown</td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>AliExpress, China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -40,13 +51,21 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -76,11 +95,11 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br>2x User LED (<code>PD2</code>, <code>PA8</code>)</td>
+        <td>Power LED (<b>D2</b>, +3.3V)<br>User LED (<b>D1</b>, <code>PD2</code>, sink)<br>User LED (<b>D0</b>, <code>PA8</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>2x 2-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)<br>3x User button (<code>PA0</code>, <code>PC13</code>, <code>PC1</code>)</td>
+        <td>Reset button (<b>REST</b>, <code>NRST</code>)<br>2-way jumper (<code>BOOT0</code>)<br>2-way jumper (<code>BOOT1</code>)<br>User button (<b>WK_UP</b>, <code>PA0</code>, active high)<br>User button (<b>KEY1</b>, <code>PC13</code>, active low)<br>User button (<b>KEY0</b>, <code>PC1</code>, active low)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -99,6 +118,14 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
         <td>Mounting</td>
         <td>4x mounting hole (M3)</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -110,8 +137,6 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
 ![STM32 Mini V2.0 Bottom view](assets/boards/STM32F103RCT6_STM32_Mini_V2.0-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -147,8 +172,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | PB13  | PB13         |
 
 # Header 2
-
-The lower main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -252,18 +275,6 @@ The lower main header as seen on the top view. Pins listed in a clock-wise order
 | MOSI  | PA7          |
 | MISO  | PA6          |
 | IRQ   | PC5          |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| D2     | LED          | Power | -         | +3.3V rail   |
-| D1     | LED          | User  | Sink      | PD2          |
-| D0     | LED          | User  | Sink      | PA8          |
-| REST   | Push button  | Reset | Low       | NRST         |
-| WK_UP  | Push button  | User  | High      | PA0          |
-| KEY1   | Push button  | User  | Low       | PC13         |
-| KEY0   | Push button  | User  | Low       | PC1          |
 
 # IC - Winbond W25Q16JV (16Mb FLASH)
 

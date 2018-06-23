@@ -1,8 +1,21 @@
-![STM32F205RBT6 Waveshare CorexxxR](assets/boards/STM32F205RBT6_Waveshare_CorexxxR-1.jpg)
+![STM32F205RBT6 WaveShare CorexxxR](assets/boards/STM32F205RBT6_WaveShare_CorexxxR-1.jpg)
 
-The **Waveshare CorexxxR** board is a development board made by [Waveshare](https://www.waveshare.com/). This board features an `STM32F205RBT6`.
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>WaveShare CorexxxR</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td><a href="https://www.waveshare.com/">WaveShare</a></td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>AliExpress, China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -38,13 +51,21 @@ The **Waveshare CorexxxR** board is a development board made by [Waveshare](http
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -74,11 +95,11 @@ The **Waveshare CorexxxR** board is a development board made by [Waveshare](http
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>2x Power LED (+5V, +3.3V)</td>
+        <td>Power LED (<b>VBUS LED</b>, +5V)<br>Power LED (<b>PWR LED</b>, +3.3V)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x 2-way slide switch (<code>BOOT0</code>)<br>1x 1-way jumper for VBAT<br> 3x 1-way jumper for USB OTG</td>
+        <td>Reset button (<b>RESET</b>, <code>NRST</code>, active low)<br>2-way switch (<b>BOOT CONFIG</b>, <code>BOOT0</code>)<br>1-way jumper (<b>VBAT 3.3</b>, <code>VBAT</code>)<br>1-way jumper (<b>OTG JMP</b>, <code>PC1</code> to <code>PWR OUT</code>)<br>1-way jumper (<b>OTG JMP</b>, <code>PC2</code> to <code>FLG</code>)<br>1-way jumper (<b>OTG JMP</b>, <code>PA9</code> to <code>VBUS</code>)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -97,19 +118,25 @@ The **Waveshare CorexxxR** board is a development board made by [Waveshare](http
         <td>Mounting</td>
         <td>None</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Note:</b> This board features a power management IC.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
 
-![STM32F205RBT6 Waveshare CorexxxR](assets/boards/STM32F205RBT6_Waveshare_CorexxxR-1.jpg)
+![STM32F205RBT6 Waveshare CorexxxR](assets/boards/STM32F205RBT6_WaveShare_CorexxxR-1.jpg)
 
-![STM32F205RBT6 Waveshare CorexxxR Top view](assets/boards/STM32F205RBT6_Waveshare_CorexxxR-2.jpg)
+![STM32F205RBT6 Waveshare CorexxxR Top view](assets/boards/STM32F205RBT6_WaveShare_CorexxxR-2.jpg)
 
-![STM32F205RBT6 Waveshare CorexxxR Bottom view](assets/boards/STM32F205RBT6_Waveshare_CorexxxR-3.jpg)
+![STM32F205RBT6 Waveshare CorexxxR Bottom view](assets/boards/STM32F205RBT6_WaveShare_CorexxxR-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -147,8 +174,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | 5V OUT| +5V out      |
 
 # Header 2
-
-The right main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -219,17 +244,3 @@ The right main header as seen on the top view. Pins listed in a clock-wise order
 | 18    | Ground plane | GND   | -     |
 | 19    | Ground plane | GND   | -     |
 | 20    | +3.3V rail   | VCC   | -     |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| VBUS LED | LED        | Power | -         | +5V rail     |
-| PWR LED | LED         | Power | -         | +3.3V rail   |
-| RESET  | Push button  | Reset | Low       | NRST         |
-| BOOT CONFIG | 2-way slide switch | Boot | -     | BOOT0        |
-| -      | 3-way slide switch | Power | -   | Selects which power source to use (USB, 5VIN or +3.3V directly) |
-| VBAT 3.3 | 1-way jumper | Power | - | Jumper to connect VBAT to the +3.3V rail |
-| OTG JMP | 1-way jumper | USB | - | Connects PC1 to PWR OUT |
-| OTG JMP | 1-way jumper | USB | - | Connects PC2 to FLG |
-| OTG JMP | 1-way jumper | USB | - | Connects PA9 to VBUS |

@@ -14,7 +14,7 @@
     </tr>
     <tr>
         <td>Origin</td>
-        <td>China</td>
+        <td>AliExpress, China</td>
     </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
@@ -53,18 +53,18 @@
     <tr>
         <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br><code>5V</code> pin (+5V)<br>USB connector (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator: brand</td>
+        <td>Regulator manufacturer</td>
         <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
     </tr>
     <tr>
-        <td>Regulator: part</td>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
     </tr>
     <tr>
-        <td>Regulator: package</td>
+        <td>Regulator package</td>
         <td>SOT223</td>
     </tr>
     <tr>
@@ -139,8 +139,6 @@
 
 # Header 1
 
-The upper main header as seen on the top view. Pins listed in a clock-wise order.
-
 | Pin   | Connected to |
 | ----- | ------------ |
 | 5V    | +5V rail     |
@@ -156,8 +154,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | 3V3   | +3.3V rail   |
 
 # Header 2
-
-The lower main header as seen on the top view. Pins listed in a clock-wise order.
 
 | Pin   | Connected to |
 | ----- | ------------ |

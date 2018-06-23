@@ -1,10 +1,21 @@
 ![Euse M3 DEMO](assets/boards/STM32F103ZET6_Euse_M3_DEMO-1.jpg)
 
-The **Euse M3 DEMO** is a Chinese development board featuring an `STM32F103ZET6` device. This board can be bought from Ebay and Aliexpress.
-
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>Euse M3 DEMO</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td><a href="https://euse.world.taobao.com/">Euse</a></td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>AliExpress, China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -40,13 +51,21 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.holtek.com.tw/">Holtek Semiconductor Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.holtek.com.tw/documents/10179/82844a36-1633-498c-a6e3-4d99f2d0f6d7">HT7833</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT23-5</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -76,11 +95,11 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br>2x User LED (<code>PC0</code>, <code>PD3</code>)</td>
+        <td>Power LED (<b>POW</b>, +3.3V)<br>User LED (<b>LED1</b>, <code>PC0</code>, sink)<br>User LED (<b>LED2</b>, <code>PD3</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>2x 2-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)<br>2x User button (<code>PA0</code>, <code>PF11</code>)<br>1x BOOT0 push button</td>
+        <td>Reset button (<b>RESET</b>, <code>NRST</code>, active low)<br>2-way jumper (<b>BT0</b>, <code>BOOT0</code>)<br>2-way jumper (<b>BT1</b>, <code>BOOT1</code>)<br>User button (<b>KEY1</b>, <code>PA0</code>, active high)<br>(<b>KEY2</b>, <code>PF11</code>, active high)<br>BOOT0 button (<b>BOOT0 SET1</b>, <code>BOOT0</code>, active high)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -99,6 +118,14 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
         <td>Mounting</td>
         <td>4x mounting hole (M2)</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -110,8 +137,6 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
 ![Euse M3 DEMO Bottom view](assets/boards/STM32F103ZET6_Euse_M3_DEMO-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -181,8 +206,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | A6    | PA6          |
 
 # Header 2
-
-The right main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -348,17 +371,3 @@ The right main header as seen on the top view. Pins listed in a clock-wise order
 | F10   | PF10         |
 | B1    | PB1          |
 | B2    | PB2          |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| POW    | LED          | Power | -         | +3.3V rail   |
-| LED1   | LED          | User  | Sink      | PC0          |
-| LED2   | LED          | User  | Sink      | PD3          |
-| RESET  | Push button  | Reset | Low       | NRST         |
-| KEY1   | Push button  | User  | High      | PA0          |
-| KEY2   | Push button  | User  | High      | PF11         |
-| BOOT0 SET1 | Push button  | Boot  | High  | BOOT0        |
-| BT0    | 2-way jumper | Boot  | -         | BOOT0        |
-| BT1    | 2-way jumper | Boot  | -         | BOOT1        |

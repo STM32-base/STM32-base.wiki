@@ -51,13 +51,21 @@
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -87,11 +95,11 @@
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V, D3)<br>2x User LED (<code>PE5</code> D2, <code>PB5</code> D4)</td>
+        <td>Power LED (<b>D3</b>, +3.3V)<br>User LED (<b>D2</b>, <code>PE5</code>, active low)<br>User LED (<b>D4</b>, <code>PB5</code>, active low)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code> REST)<br>2x 2-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)<br>3x User button (<code>PE2</code> KEY1 active low, <code>PE1</code> KEY2 active low, <code>PA0</code> WK_UP active high)</td>
+        <td>Reset button (<b>REST</b>, <code>NRST</code>, active low)<br>2-way jumper (<code>BOOT0</code>)<br>2-way jumper (<code>BOOT1</code>)<br>User button (<b>KEY1</b>, <code>PE2</code>, active low)<br>User button (<b>KEY2</b>, <code>PE1</code>, active low)<br>User button (<b>WK_UP</b>, <code>PA0</code>, active high)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -110,6 +118,14 @@
         <td>Mounting</td>
         <td>4x mounting hole (M2)</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -121,8 +137,6 @@
 ![F103ZE board Bottom view](assets/boards/STM32F103ZET6_F103ZE-Board-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -188,8 +202,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | 5V    | +5V rail     |
 
 # Header 2
-
-The lower main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |

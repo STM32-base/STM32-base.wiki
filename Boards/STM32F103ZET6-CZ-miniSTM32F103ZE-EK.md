@@ -1,8 +1,21 @@
 ![CZ miniSTM32F103ZE-EK](assets/boards/STM32F103ZET6_CZ_mini-EK-1.jpg)
 
-The **CZ miniSTM32F103ZE-EK** is a larger sized Chinese development board featuring an `STM32F103ZET6` microcontroller. There is also a very similar version with an `STM32F103VET6` microcontroller. This board can be bought from Ebay and Aliexpress.
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>CZ miniSTM32F103ZE-EK</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td>Unknown</td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>AliExpress, China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -38,13 +51,21 @@ The **CZ miniSTM32F103ZE-EK** is a larger sized Chinese development board featur
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -74,11 +95,11 @@ The **CZ miniSTM32F103ZE-EK** is a larger sized Chinese development board featur
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br>2x User LED (<code>PE2</code>, <code>PE0</code>)</td>
+        <td>Power LED (<b>Pwr</b>, +3.3V)<br>User LED (<b>DS2</b>, <code>PE2</code>, sink)<br>User LED (<b>DS3</b>, <code>PE0</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>2x 2-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)<br>2x User button (<code>PB10</code>, <code>PB11</code>)<br>Switch on +5V from USB and power jack</td>
+        <td>Reset button (<b>RESET</b>, <code>NRST</code>, active low)<br>2-way jumper (<code>BOOT0</code>)<br>2-way jumper (<code>BOOT1</code>)<br>User button (<b>K1</b>, <code>PB10</code>, active low)<br>User button (<b>K2</b>, <code>PB11</code>, active low)<br>Switch (<b>Pwr</b> +5V USB and power jack)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -97,6 +118,14 @@ The **CZ miniSTM32F103ZE-EK** is a larger sized Chinese development board featur
         <td>Mounting</td>
         <td>4x mounting hole (M3)</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -108,8 +137,6 @@ The **CZ miniSTM32F103ZE-EK** is a larger sized Chinese development board featur
 ![CZ miniSTM32F103ZE-EK Bottom view](assets/boards/STM32F103ZET6_CZ_mini-EK-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -165,8 +192,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | GND   | Ground plane |
 
 # Header 2
-
-The right main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -341,15 +366,3 @@ The right main header as seen on the top view. Pins listed in a clock-wise order
 | E3    | PE3          |
 | 3V3   | +3.3V rail   |
 | GND   | Ground plane |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| Pwr    | LED          | Power | -         | +3.3V rail   |
-| DS2    | LED          | User  | Sink      | PE2          |
-| DS3    | LED          | User  | Sink      | PE0          |
-| RESET  | Push button  | Reset | Low       | NRST         |
-| K1     | Push button  | User  | Low       | PB10         |
-| K2     | Push button  | User  | Low       | PB11         |
-| Pwr    | Switch       | Power | -         | Enables power from USB ports and power jack. |

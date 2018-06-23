@@ -51,13 +51,21 @@
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -87,11 +95,11 @@
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V), 1x User LED (<code>PB0</code> D2 sink)</td>
+        <td>Power LED (<b>D1</b>, +3.3V)<br>User LED (<b>D2</b>, <code>PB0</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x double DIP-switch (<code>BOOT0</code>, <code>BOOT1</code>)<br>1x User button (<code>PA0</code> KEY active low)</td>
+        <td>Reset button (<code>NRST</code>, active low)<br>DIP-switch (<code>BOOT0</code>, <code>BOOT1</code>)<br>User button (<b>KEY</b>, <code>PA0</code>, active low)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -110,6 +118,14 @@
         <td>Mounting</td>
         <td>None</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -121,8 +137,6 @@
 ![SR board Bottom view](assets/boards/STM32F407VGT6_SR_Board-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -172,8 +186,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | E3    | PE3          |
 
 # Header 2
-
-The lower main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |

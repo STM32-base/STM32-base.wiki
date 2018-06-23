@@ -1,8 +1,21 @@
 ![Ugly Board](assets/boards/STM32F103C8T6_Ugly_Board-1.jpg)
 
-The **Ugly Board** is a Chinese development board featuring an `STM32F103C8T6` microcontroller. This board got its name from the [STM32duino project](https://github.com/rogerclarkmelbourne/Arduino_STM32)'s [wiki page](http://wiki.stm32duino.com/index.php?title=Ugly_board) on this board.
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>Ugly Board</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td>Unknown</td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>AliExpress, China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -38,13 +51,21 @@ The **Ugly Board** is a Chinese development board featuring an `STM32F103C8T6` m
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -74,11 +95,11 @@ The **Ugly Board** is a Chinese development board featuring an `STM32F103C8T6` m
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br>1x User LED (<code>PB8</code>)</td>
+        <td>Power LED (<b>D2</b>, +3.3V)<br>User LED (<b>D1</b>, <code>PB8</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x User button (<code>PC13</code>)<br>1x 1-way jumper (<code>BOOT0</code>)</td>
+        <td>Reset button (<b>REST</b>, <code>NRST</code>, active low)<br>User button (<b>KEY</b>, <code>PC13</code>, active low)<br>1-way jumper (<code>BOOT0</code>, active high)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -97,6 +118,15 @@ The **Ugly Board** is a Chinese development board featuring an `STM32F103C8T6` m
         <td>Mounting</td>
         <td>None</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+                <li><b>Trivia:</b> This board got its name from the <a href="https://github.com/rogerclarkmelbourne/Arduino_STM32">STM32duino project's</a> <a href="http://wiki.stm32duino.com/index.php?title=Ugly_board">wiki page</a> on this board.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -108,8 +138,6 @@ The **Ugly Board** is a Chinese development board featuring an `STM32F103C8T6` m
 ![Ugly Board Bottom view](assets/boards/STM32F103C8T6_Ugly_Board-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -135,8 +163,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | PB12  | PB12         |
 
 # Header 2
-
-The lower main header as seen on the top view. Pins listed in a clock-wise order.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -208,13 +234,3 @@ The lower main header as seen on the top view. Pins listed in a clock-wise order
 | PB1   | PB1          |
 | PA4   | PA4          |
 | PB10  | PB10         |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| D2     | LED          | Power | -         | +3.3V rail   |
-| D1     | LED          | User  | Sink      | PB8          |
-| REST   | Push button  | Reset | Low       | NRST         |
-| KEY    | Push button  | User  | Low       | PC13         |
-| -      | 1-way jumper | Boot  | High      | BOOT0        |

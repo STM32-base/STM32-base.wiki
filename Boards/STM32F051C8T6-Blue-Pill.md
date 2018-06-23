@@ -6,7 +6,7 @@
     <tr>
         <td rowspan="3"><b>Board</b></td>
         <td>Name</td>
-        <td>F0 Blue Pill</td>
+        <td>(F0) Blue Pill</td>
     </tr>
     <tr>
         <td>Brand</td>
@@ -14,7 +14,7 @@
     </tr>
     <tr>
         <td>Origin</td>
-        <td>China</td>
+        <td>AliExpress, China</td>
     </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
@@ -53,18 +53,18 @@
     <tr>
         <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3.3</code> pin (+3.3V)<br><code>5V</code> pin (+5V)<br>USB connector (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator: brand</td>
+        <td>Regulator manufacturer</td>
         <td><a href="https://www.torexsemi.com/">Torex Semiconductior</a></td>
     </tr>
     <tr>
-        <td>Regulator: part</td>
-        <td><a href="https://www.torexsemi.com/file/xc6204/XC6204-XC6205.pdf">XC6204 (4A2D)</a></td>
+        <td>Regulator part number</td>
+        <td><a href="https://www.torexsemi.com/file/xc6204/XC6204-XC6205.pdf">XC6204 (<code>4A2D</code>)</a></td>
     </tr>
     <tr>
-        <td>Regulator: package</td>
+        <td>Regulator package</td>
         <td>SOT753</td>
     </tr>
     <tr>
@@ -140,8 +140,6 @@
 
 # Header 1
 
-The upper main header as seen on the top view. Pins listed in a clock-wise order.
-
 | Pin   | Connected to |
 | ----: | ------------ |
 | G     | Ground plane |
@@ -166,8 +164,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | VB    | VBAT         |
 
 # Header 2
-
-The lower main header as seen on the top view. Pins listed in a clock wise order.
 
 | Pin   | Connected to |
 | ----: | ------------ |

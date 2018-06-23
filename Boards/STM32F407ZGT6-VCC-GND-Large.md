@@ -51,13 +51,21 @@
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
-        <td><a href="http://www.txsemi.com/Upload/TX6211B_V12-11264794020.pdf">TX6211B (designator: DE=A1D)</a></td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://txsemi.com/">Shanghai TX Electronics Sci-Tech Co., Ltd</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
+        <td><a href="http://www.txsemi.com/Upload/TX6211B_V12-11264794020.pdf">TX6211B (<code>DE=A1D</code>)</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT353</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -87,11 +95,11 @@
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V), 1x User LED (<code>PG15</code>)</td>
+        <td>Power LED (<b>PWR</b>, +3.3V)<br>User LED (<b>PG15</b>, <code>PG15</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x double DIP-switch (<code>BOOT0</code>, <code>BOOT1</code>)</td>
+        <td>Reset button (<b>RESET</b>, <code>NRST</code>, active low)<br>DIP-switch (<code>BOOT0</code>, <code>BOOT1</code>)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -110,6 +118,14 @@
         <td>Mounting</td>
         <td>None</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Picture
@@ -121,8 +137,6 @@
 ![STM32F407ZGT6 vcc-gnd.com Large Bottom view](assets/boards/STM32F407ZGT6_vcc-gnd.com_Large-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -173,8 +187,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 
 # Header 2
 
-The right main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
-
 | Pin   | Connected to |
 | ----: | ------------ |
 | G6    | PG6          |
@@ -204,10 +216,7 @@ The right main header as seen on the top view. Pins listed in a clock-wise order
 | E10   | PE10         |
 | E11   | PE11         |
 
-
 # Header 3
-
-The lower main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -308,16 +317,6 @@ The left main header as seen on the top view. Pins listed in a clock-wise order,
 | RSV   | N.C.         |
 | CD    | PC7          |
 | BODY  | Ground plane |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| PWR    | LED          | Power | -         | +3.3V rail   |
-| PB9    | LED          | User  | Sink      | PG15         |
-| RESET  | Push button  | Reset | Low       | NRST         |
-| BOOT0  | DIP-Switch   | Boot  | -         | BOOT0        |
-| BOOT1  | DIP-Switch   | Boot  | -         | BOOT1        |
 
 # IC - Atmel AT24C08N (8Kb EEPROM)
 

@@ -1,10 +1,21 @@
 ![Euse Board](assets/boards/STM32F103RCT6_Euse_Board-1.jpg)
 
-The **Euse Board** is a Chinese development board featuring an `STM32F103RCT6` microcontroller. It can be bought from Ebay and Aliexpress.
-
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>Euse Board</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td><a href="https://euse.world.taobao.com/">Euse</a></td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>AliExpress, China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -40,13 +51,21 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
-        <td><a href="http://www.e-ele.net/DataSheet/HT75XX-1.pdf">HT7533-1</a></td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.holtek.com.tw/">Holtek Semiconductor Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
+        <td><a href="http://www.holtek.com.tw/documents/10179/11842/HT75xx-1v230.pdf">HT7533-1</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT23-5</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -76,11 +95,11 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+5V)<br>1x User LED (<code>PB10</code>)</td>
+        <td>Power LED (<b>PD1</b>, +5V)<br>User LED (<b>LD1</b>, <code>PB10</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x DIP-Switch (<code>BOOT0</code>, <code>BOOT1</code>)<br>1x 2-way jumper (<code>VBAT</code> +3.3V or battery)<br>7x 1-way enable jumper (User led, USB D-, USB D+, OSC_32_IN, OSC_32_OUT, OSC_IN, OSC_OUT)</td>
+        <td>Reset button (<b>RESET</b>, <code>NRST</code>, active low)<br>DIP-Switch (<code>BOOT0</code>, <code>BOOT1</code>)<br>2-way jumper (<b>J7</b>, <code>VBAT</code>, +3.3V or battery)<br>1-way jumper (<b>LS1</b>, Enable user LED)<br>1-way jumper (<b>US2</b>, Enable USB D-)<br>1-way jumper (<b>US1</b>, Enable USB D+)<br>1-way jumper (<b>MS1</b>, Enable OSC_32_IN)<br>1-way jumper (<b>MS2</b>, Enable OSC_32_OUT)<br>1-way jumper (<b>MS3</b>, Enable OSC_IN)<br>1-way jumper (<b>MS4</b>, Enable OSC_OUT)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -99,6 +118,14 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
         <td>Mounting</td>
         <td>4x mounting hole (M2)</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -110,8 +137,6 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
 ![Euse Board Bottom view](assets/boards/STM32F103RCT6_Euse_Board-3.jpg)
 
 # Header 1
-
-The right main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -145,8 +170,6 @@ The right main header as seen on the top view. Pins listed in a clock-wise order
 | GND   | Ground plane |
 
 # Header 2
-
-The left main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -231,22 +254,3 @@ The left main header as seen on the top view. Pins listed in a clock-wise order,
 | TX    | PA9          |
 | RX    | PA10         |
 | GND   | Ground plane |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| PD1    | LED          | Power | -         | +3.3V rail   |
-| LD1    | LED          | User  | Sink      | PB10         |
-| RESET  | Push button  | Reset | Low       | NRST         |
-| BOOT0  | DIP-Switch   | Boot  | -         | BOOT0        |
-| BOOT1  | DIP-Switch   | Boot  | -         | BOOT1        |
-| J7     | 2-way jumper | Power | -         | Selects power on VBAT to +3.3V or battery |
-| LS1    | 1-way jumper | -     | -         | Enables the user (LD1) LED |
-| US2    | 1-way jumper | -     | -         | Enables USB D- pin |
-| US1    | 1-way jumper | -     | -         | Enables USB D+ pin |
-| MS1    | 1-way jumper | -     | -         | Enables OSC_32_IN |
-| MS2    | 1-way jumper | -     | -         | Enables OSC_32_OUT |
-| MS3    | 1-way jumper | -     | -         | Enables OSC_IN |
-| MS4    | 1-way jumper | -     | -         | Enables OSC_OUT |
-

@@ -51,13 +51,21 @@
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -87,11 +95,11 @@
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V), 1x User LED (<code>PD12</code>, D1 sink)</td>
+        <td>Power LED (+3.3V)<br>User LED (<b>D1</b>, <code>PD12</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x 1-way jumper (<code>BOOT0, active low</code>)<br>1x User button (<code>PA0</code>, active high)</td>
+        <td>Reset button (<code>NRST</code>, active low)<br>1-way jumper (<code>BOOT0</code>, active low)<br>User button (<b>KEY</b>, <code>PA0</code>, active high)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -109,6 +117,14 @@
     <tr>
         <td>Mounting</td>
         <td>None</td>
+    </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
     </tr>
 </table>
 

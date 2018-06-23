@@ -51,13 +51,21 @@
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -87,11 +95,11 @@
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V), 1x Power LED (+5V USB)</td>
+        <td>Power LED (<b>PWR LED</b>, +3.3V)<br>Power LED (<b>VBUS LED</b>, +5V USB)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x slide switch (BOOT0)<br>1x slide switch (+5V USB / N.C. / +5V in)<br>2x 1-way jumper (VREF+ to +3.3V rail, VBAT to +3.3V rail)<br>3x 1-way jumper (USB OTG FLG to PE3, USB OTG PWR OUT to PE2, USB OTG VBUS to PA9)</td>
+        <td>Reset button (<b>RESET</b>, <code>NRST</code>, active low)<br>Switch (<b>BOOT CONFIG</b>, <code>BOOT0</code>)<br>3-way switch (+5V USB / N.C. / +5V in)<br>1-way jumper (<code>VREF+</code> to +3.3V rail)<br>1-way jumper (<code>VBAT</code> to +3.3V rail)<br>1-way jumper (<b>OTG JMP</b>, <code>PC1</code> to <code>PWR OUT</code>)<br>1-way jumper (<b>OTG JMP</b>, <code>PC2</code> to <code>FLG</code>)<br>1-way jumper (<b>OTG JMP</b>, <code>PA9</code> to <code>VBUS</code>)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -109,6 +117,14 @@
     <tr>
         <td>Mounting</td>
         <td>None</td>
+    </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
     </tr>
 </table>
 

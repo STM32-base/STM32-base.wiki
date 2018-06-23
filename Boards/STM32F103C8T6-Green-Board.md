@@ -1,8 +1,21 @@
 ![Green Board](assets/boards/STM32F103C8T6_Green_Board-1.jpg)
 
-The **Green Board** is a larger Chinese development board featuring an `STM32F103C8T6` microcontroller. It can be bougth from Ebay and Aliexpress.
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>Green Board</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td>Unknown</td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>AliExpress, China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -38,17 +51,25 @@ The **Green Board** is a larger Chinese development board featuring an `STM32F10
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V) <br> USB connector (+5V) <br> <code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
-        <td><a href="https://www.torexsemi.com/file/xc6206/XC6206.pdf">TX6206A</a></td>
+        <td>Regulator manufacturer</td>
+        <td><a href="https://www.torexsemi.com/">Torex Semiconductior</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
+        <td><a href="https://www.torexsemi.com/file/xc6204/XC6204-XC6205.pdf">XC6204 (<code>4A2D</code>)</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT89</td>
     </tr>
     <tr>
         <td>Output</td>
-        <td>+3.3V @ 200mA</td>
+        <td>+3.3V @ 150mA</td>
     </tr>
     <tr>
         <td>Battery holder</td>
@@ -74,11 +95,11 @@ The **Green Board** is a larger Chinese development board featuring an `STM32F10
     <tr>
         <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+5V)<br>2x User controllable LED (<code>PB0</code>, <code>PB1</code>)</td>
+        <td>Power LED (+5V)<br>User LED (<b>LED1</b>, <code>PB0</code>, source)<br>User LED (<b>LED2</b>, <code>PB1</code>, source)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x 1-way jumper (<code>BOOT0</code>)</td>
+        <td>1-way jumper (<b>BOOT0</b>, <code>BOOT0</code>, active high)<br>User button (<b>KEY</b>, <code>PB2</code>, active low)<br>2-way switch (+5V from USB / +5V IN)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -97,6 +118,14 @@ The **Green Board** is a larger Chinese development board featuring an `STM32F10
         <td>Mounting</td>
         <td>4x mounting hole (M3)</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Note:</b> This board features a switch which is used to select the +5V source. Either +5V from USB or +5V from the <code>5V IN</code> pin.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -108,8 +137,6 @@ The **Green Board** is a larger Chinese development board featuring an `STM32F10
 ![Green Board Bottom view](assets/boards/STM32F103C8T6_Green_Board-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -139,8 +166,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | 3V3   | +3.3V rail   |
 
 # Header 2
-
-The lower main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -225,14 +250,3 @@ The left main header as seen on the top view. Pins listed in a clock-wise order,
 | ----: | ------------ |
 | -     | Ground plane |
 | +     | +5V rail     |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| -      | LED          | Power | -         | +5V          |
-| LED1   | LED          | User  | Source    | PB0          |
-| LED2   | LED          | User  | Source    | PB1          |
-| KEY    | Push button  | User  | Low       | PB2          |
-| BOOT0  | 1-way jumper | Boot  | High      | BOOT0        |
-| -      | Switch       | Power | -         | +5V from USB and 5V IN |

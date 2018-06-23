@@ -51,13 +51,21 @@
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -87,11 +95,11 @@
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V), 2x User LED (<code>PA6</code>, <code>PA7</code>)</td>
+        <td>Power LED (<b>D1</b>, +3.3V)<br>User LED (<b>D2</b>, <code>PA6</code>, sink)<br>User LED (<b>D3</b>, <code>PA7</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>1x User button (Wakeup: <code>PA0</code>)<br>2x 2-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)<br>2x User button (<code>PE4</code>, <code>PE3</code>)</td>
+        <td>Reset button (<b>RST</b>, <code>NRST</code>, active low)<br>User button (<b>WK_UP</b>, <code>PA0</code>, active high)<br>2-way jumper (<b>BT0</b>, <code>BOOT0</code>)<br>2-way jumper (<b>BT1</b>, <code>BOOT1</code>)<br>User button (<b>K0</b>, <code>PE4</code>, active low)<br>User button (<b>K1</b>, <code>PE3</code>, active low)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -109,6 +117,14 @@
     <tr>
         <td>Mounting</td>
         <td>4x mounting hole (M3)</td>
+    </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
     </tr>
 </table>
 
@@ -334,20 +350,6 @@
 | NC    | N.C.         |
 | GND   | Ground plane |
 | 3.3V  | +3.3V rail   |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| D1     | LED          | Power | -         | +3.3V rail   |
-| D2     | LED          | User  | Sink      | PA6          |
-| D3     | LED          | User  | Sink      | PA7          |
-| RST    | Push button  | Reset | Low       | NRST         |
-| K_UP   | Push button  | User  | High      | PA0          |
-| K0     | Push button  | User  | Low       | PE4          |
-| K1     | Push button  | User  | Low       | PE3          |
-| BT0    | 2-way jumper | Boot  | -         | BOOT0        |
-| BT1    | 2-way jumper | Boot  | -         | BOOT1        |
 
 # IC - Winbond W25Q16JV (16Mb FLASH)
 

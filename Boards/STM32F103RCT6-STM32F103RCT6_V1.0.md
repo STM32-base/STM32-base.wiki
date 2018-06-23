@@ -51,13 +51,21 @@
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V) <br> USB connector (+5V) <br> <code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -87,11 +95,11 @@
     <tr>
         <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br>1x User controllable LED (<code>PA8, sink</code>)</td>
+        <td>Power LED (<b>LED1</b>, +3.3V)<br>User LED (<b>D2</b>, <code>PA8</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>2x DIP-switch (<code>BOOT0</code>, <code>BOOT1</code>)<br>1x User switch (<code>PC0</code>, active low)<br>1x slider switch (+5V from USB)<br>1x User led jumper (PA8 to LED)<br>2x USB jumper (D+ and D-)</td>
+        <td>Reset button (<b>RSET</b>, <code>NRST</code>, active low)<br>DIP-switch (<code>BOOT0</code>, <code>BOOT1</code>)<br>User switch (<b>KEY</b>, <code>PC0</code>, active low)<br>Switch (+5V from USB)<br>1-way jumper (Enable user LED)<br>1-way jumper (Enable USB D-)<br>1-way jumper (Enable USB D+)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -110,6 +118,14 @@
         <td>Mounting</td>
         <td>4x mounting hole (M3)</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -121,8 +137,6 @@
 ![STM32F103RCT6 V1.0 Bottom view](assets/boards/STM32F103RCT6_STM32F103RCT6_V1.0-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -162,8 +176,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 | 3V3   | +3.3V rail   |
 
 # Header 2
-
-The lower main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |

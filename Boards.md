@@ -1,4 +1,4 @@
-This page contains a list links to STM32 development board pages. This list contains both Chinese boards and official boards. The board pages contain one main table with different groups of information on the board. Then follow three pictures of the board (perspective, top view and bottom view). After the pictures, the pinouts of the different headers and connectors are listed as tables. Click [here](#stm32f0-boards) to jump to the boards list.
+This page contains a list of all the board pages which describe STM32 development boards. This list contains both Chinese development boards and official ST development boards. The board pages contain one main table with different groups of information on the board. After that follow three pictures of the board (perspective, top view and bottom view). Afther the pictures, the pinouts of the different headers and connectors are listed. Headers and their pins are listed clock-wise (based on the top view) with the outer pin first (for double row headers). Click [here](#stm32f0-boards) to jump to the boards list.
 
 # STM32F0 boards
 
@@ -32,9 +32,9 @@ This page contains a list links to STM32 development board pages. This list cont
  * [STM32F103ZET6 - F103ZE Board](STM32F103ZET6-F103ZE-Board)
  * [STM32F103ZET6 - vcc-gnd.com XLarge](STM32F103ZET6-VCC-GND-XLarge)
 
- # STM32F2 boards
+# STM32F2 boards
 
- * [STM32F205RBT6 - Waveshare CorexxxR](STM32F205RBT6-Waveshare-CorexxxR)
+ * [STM32F205RBT6 - WaveShare CorexxxR](STM32F205RBT6-WaveShare-CorexxxR)
 
 # STM32F4 boards
 

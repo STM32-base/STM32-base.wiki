@@ -1,10 +1,21 @@
 ![Strange Thing](assets/boards/STM32F103C8T6_Strange_Thing-1.jpg)
 
-This board has no particular name, but it look rather strange so I nicknamed it **Strange Thing**. This board features an `STM32F103C8T6` microcontroller. It can be bougth from Ebay and Aliexpress.
-
-_Warning: The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time._
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>Strange Thing</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td>Unknown</td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>AliExpress, China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -40,13 +51,21 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
         <td>32.768kHz</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>3V3</code> pin (+3.3V)<br>USB connector (+5V)<br><code>5V</code> pin (+5V)</td>
+        <td>Any +3.3V pin (+3.3V)<br>Any +5V pin (+5V)<br>USB connector (+5V)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -76,11 +95,11 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
     <tr>
         <td rowspan="3>"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x Power LED (+3.3V)<br>1x User LED (<code>PB0</code>)</td>
+        <td>Power LED (+3.3V)<br>User LED (<code>PB0</code>, sink)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br>2x 1-way jumper (<code>BOOT0</code>, <code>BOOT1</code>)</td>
+        <td>Reset button (<b>NRST</b>, <code>NRST</code>, active low)<br>1-way jumper (<b>BT0</b>, <code>BOOT0</code>, active low)<br>1-way jumper (<b>BT1</b>, <code>BOOT1</code>, active low)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -99,6 +118,14 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
         <td>Mounting</td>
         <td>None</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Warning:</b> The +5V pins on this board are directly connected to the +5V pin of the USB connector. There is no protection in place. Do not power this board through USB and an external power supply at the same time.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -110,8 +137,6 @@ _Warning: The +5V pins on this board are directly connected to the +5V pin of th
 ![Strange Thing Bottom view](assets/boards/STM32F103C8T6_Strange_Thing-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -134,8 +159,6 @@ The upper main header as seen on the top view. Pins listed in a clock-wise order
 
 # Header 2
 
-The right main header as seen on the top view. Pins listed in a clock-wise order.
-
 | Pin   | Connected to |
 | ----: | ------------ |
 | 3.3   | +3.3V rail   |
@@ -153,8 +176,6 @@ The right main header as seen on the top view. Pins listed in a clock-wise order
 | GND   | Ground plane |
 
 # Header 3
-
-The lower main header as seen on the top view. Pins listed in a clock-wise order, alternating the outer pin with the inner pin.
 
 | Pin   | Connected to |
 | ----: | ------------ |
@@ -202,13 +223,3 @@ The lower main header as seen on the top view. Pins listed in a clock-wise order
 | TXD   | PA9          |
 | RXD   | PA10         |
 | +5V   | +5V rail     |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| -      | LED          | Power | -         | +3.3V rail   |
-| -      | LED          | User  | Sink      | PB0          |
-| NRST   | Push button  | Reset | Low       | NRST         |
-| BT0    | 1-way jumper | Boot  | Low       | BOOT0        |
-| BT1    | 1-way jumper | Boot  | Low       | BOOT1        |

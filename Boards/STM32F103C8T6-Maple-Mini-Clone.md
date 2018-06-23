@@ -1,10 +1,21 @@
 ![Maple Mini Clone](assets/boards/STM32F103C8T6_Maple_Mini_Clone-1.jpg)
 
-The **Maple Mini Clone** is a Chinse clone of the official [Maple Mini](https://www.leaflabs.com/maple/) originally made by [Leaflabs](https://www.leaflabs.com/). The originial Maple Mini was designed to be used with the standard [Arduino IDE](https://www.arduino.cc/en/Main/software). The official Maple products are no longer supported. The software has since been forked and is maintained under the [STM32duino](http://wiki.stm32duino.com/index.php?title=Main_Page) flag, supporting more boards than the original Maple project.
-
-This board features an `STM32F103C8T6` microcontroller. This board can be bought from Ebay and Aliexpress. A more populair alternative to this board is the [Blue Pill](STM32F103C8T6-Blue-Pill).
+# Overview
 
 <table>
+    <tr>
+        <td rowspan="3"><b>Board</b></td>
+        <td>Name</td>
+        <td>Maple Mini Clone</td>
+    </tr>
+    <tr>
+        <td>Brand</td>
+        <td>Unknown</td>
+    </tr>
+    <tr>
+        <td>Origin</td>
+        <td>AliExpress, China</td>
+    </tr>
     <tr>
         <td rowspan="6"><b>Microcontroller</b></td>
         <td>Part</td>
@@ -40,13 +51,21 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
         <td>None</td>
     </tr>
     <tr>
-        <td rowspan="4"><b>Power</b></td>
+        <td rowspan="6"><b>Power</b></td>
         <td>Sources</td>
-        <td><code>Vcc</code> pin (+3.3V) <br> USB connector (+5V) <br> <code>Vin</code> pin (+15V max.)</td>
+        <td>Any +3.3V pin (+3.3V)<br>USB connector (+5V)<br><code>Vin</code> pin (+15V max.)</td>
     </tr>
     <tr>
-        <td>Regulator</td>
+        <td>Regulator manufacturer</td>
+        <td><a href="http://www.advanced-monolithic.com/">Advanced Monolithic Systems Inc.</a></td>
+    </tr>
+    <tr>
+        <td>Regulator part number</td>
         <td><a href="http://www.advanced-monolithic.com/pdf/ds1117.pdf">AMS1117</a></td>
+    </tr>
+    <tr>
+        <td>Regulator package</td>
+        <td>SOT223</td>
     </tr>
     <tr>
         <td>Output</td>
@@ -71,16 +90,16 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
     </tr>
     <tr>
         <td>USB</td>
-        <td>Mini-B</td>
+        <td>Mini</td>
     </tr>
     <tr>
         <td rowspan="3"><b>I/O</b></td>
         <td>LEDs</td>
-        <td>1x User controllable LED (<code>PB1</code>)</td>
+        <td>User LED (<b>d1=33</b>, <code>PB1</code>, source)</td>
     </tr>
     <tr>
         <td>Buttons, switches and jumpers</td>
-        <td>1x Reset button (<code>NRST</code>)<br> 1x User button (<code>PB8</code> & <code>BOOT0</code>)</td>
+        <td>Reset button (<b>reset</b>, <code>NRST</code>, active low)<br>User button (<b>but=32</b>, <code>PB8</code> and <code>BOOT0</code>, active high)</td>
     </tr>
     <tr>
         <td>Other devices</td>
@@ -99,6 +118,15 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
         <td>Mounting</td>
         <td>Breadboard</td>
     </tr>
+    <tr>
+        <td><b>Remarks</b></td>
+        <td colspan="2">
+            <ul>
+                <li><b>Note:</b> The user button is also connected the the BOOT0 pin. This means that this button should be pressed when flashing the microcontroller.</li>
+                <li><b>Trivia:</b> This board is a clone of the official <a href="https://www.leaflabs.com/maple/">Maple Mini</a> originally made by <a href="https://www.leaflabs.com/">Leaflabs</a>. The originial Maple Mini was designed to be used with the standard <a href="https://www.arduino.cc/en/Main/software">Arduino IDE</a>. The official Maple products are no longer supported. The software has since been forked and is maintained under the <a href="http://wiki.stm32duino.com/index.php?title=Main_Page">STM32duino</a> flag, supporting more boards than the original Maple project.</li>
+            </ul>
+        </td>
+    </tr>
 </table>
 
 # Pictures
@@ -110,8 +138,6 @@ This board features an `STM32F103C8T6` microcontroller. This board can be bought
 ![Maple Mini Clone Bottom view](assets/boards/STM32F103C8T6_Maple_Mini_Clone-3.jpg)
 
 # Header 1
-
-The upper main header as seen on the top view. Pins are listed in a clock-wise order.
 
 | Pin   | Connected to |
 | ----- | ------------ |
@@ -137,8 +163,6 @@ The upper main header as seen on the top view. Pins are listed in a clock-wise o
 | Vin   | Regulator in |
 
 # Header 2
-
-The lower main header as seen on the top view. Pins are listed in a clock-wise order.
 
 | Pin   | Connected to |
 | ----- | ------------ |
@@ -172,11 +196,3 @@ The lower main header as seen on the top view. Pins are listed in a clock-wise o
 | D+    | PA12         |
 | ID    | N.C.         |
 | GND   | Ground plane |
-
-# I/O
-
-| Name   | Type         | Use   | Direction | Connected to |
-| ------ | ------------ | ----- | --------- | ------------ |
-| d1=33  | LED          | User  | Source    | PB1          |
-| reset  | Push button  | Reset | Low       | NRST         |
-| but=32 | Push button  | User  | High      | PB8 & BOOT0  |
