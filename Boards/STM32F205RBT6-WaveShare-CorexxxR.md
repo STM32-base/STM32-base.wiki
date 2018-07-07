@@ -122,7 +122,8 @@
         <td><b>Remarks</b></td>
         <td colspan="2">
             <ul>
-                <li><b>Note:</b> This board features a power management IC.</li>
+                <li><b>Note:</b> This board features a Micrel power management IC (<a href="http://ww1.microchip.com/downloads/en/DeviceDoc/mic2025.pdf">MIC2025</a>).</li>
+                <li><b>Note:</b> This is a generic board. There are other variation available with a different microcontroller, like one with an <a href="STM32F405RGT6-WaveShare-CorexxxR">STM32F405RGT6</a> device.</li>
             </ul>
         </td>
     </tr>
@@ -217,7 +218,7 @@
 | VCC   | +5V rail     |
 | D-    | PA11         |
 | D+    | PA12         |
-| ID    | N.C.         |
+| ID    | PA10         |
 | GND   | Ground plane |
 
 # JTAG
