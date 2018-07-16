@@ -1,4 +1,4 @@
-Before you can start using the STM32-base project, you will need to install some additional software on your system. This setup guide assumes you are using a machine running a Linux Debian derivative (Debian, Ubuntu, Mint, to name a few). There is a good chance this guide can also be used for any other Unix-based system. Some of the steps in this guide may be a bit different on another system, though.
+Before you can start writing code for your STM32 device, you will need to set up the STM32 Base project and some additional software. This guide assumes you are using a machine running a Linux Debian derivative (Debian, Ubuntu, Mint, to name a few). You will probably be able to follow this guide using any other Unix-based system. Some of the steps may be a bit different on other systems, though.
 
 ## Step 0: Create a workspace folder
 
@@ -165,3 +165,4 @@ If you manually add a LED, connect:
  * the other side of the resistor to a GPIO port of your choice
 
 If you've done al things listed above, you should be able to flash a LED, either one solderd on your development board or a external one.
+

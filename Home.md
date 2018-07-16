@@ -1,10 +1,10 @@
 **NOTE: This project is work-in-progress! Anything can (and most likely will) change! Do not use the code found in this project for any critical system(s). The use of this code and its documentation is at your own risk!**
 
-Now that's out of the way, welcome to the STM32-base wiki! This wiki will contain most of the more in-depth information about the code found in the STM32-base repository and any related things that should not live in the STM32-base repository itself.
+_Welcome to the STM32 Base wiki!_ This wiki contains all of the more in-depth and background information on both the code and other files found in the [STM32-base repository](https://github.com/ThomasGravekamp/STM32-base). This wiki also contains information on STM32 development boards and other related topics.
 
 ## Setup
 
-If you want to know how to get started with the STM32-base project, please follow the [setup guide](Setup). This page will guide you trough setting up the ARM Embedded Toolchain and creating your first project.
+If you want to know how to get started with the STM32-base project, please follow the [Setup Guide](Guide:-Setup). This page will guide you trough setting up the ARM Embedded Toolchain and creating your first project.
 
 ## Flashing and debugging
 
